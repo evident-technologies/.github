@@ -1,94 +1,71 @@
-# Evident Technologies LLC
+<p align="center">
+  <img src="https://raw.githubusercontent.com/evident-technologies/.github/main/profile/assets/evident-mark.svg" alt="Evident Technologies corporate seal" width="112" height="112" />
+</p>
 
-Clear systems. Accountable technology.
+<h1 align="center">Evident Technologies LLC</h1>
 
-**Human dignity. Disciplined engineering. Verifiable work.**
+<p align="center"><strong>Human dignity. Disciplined engineering. Verifiable work.</strong></p>
 
-Evident Technologies LLC is a founder-led company based in New Jersey, United States. Our work spans
-digital engineering and practical project delivery: software, websites, native applications,
-connected systems, and contracting and trades by scoped agreement.
+<p align="center">
+  <a href="https://evidtech.com/">Company</a> ·
+  <a href="https://evidtech.com/forge/">FORGE</a> ·
+  <a href="https://accivicrecord.com/">AC Civic Record</a> ·
+  <a href="mailto:operations@evidtech.com">Contact</a>
+</p>
 
-We aim to build useful systems that people can understand, maintain, and verify. Source
-preservation, clear ownership, careful handling of information, and accountable human decisions
-guide the work.
+Evident Technologies is a founder-led company based in New Jersey. We design websites, software and practical workflows that help people understand their information, control their work and serve their communities.
 
-## Work and direction
+We believe good technology begins with the source, respects the people it serves and leaves important decisions with the people responsible for them.
 
-| Area | Scope and availability |
-| --- | --- |
-| Digital engineering | Websites, interfaces, business workflows, integrations, and technical project work, with deliverables and support established by agreement. |
-| Native software and connected systems | Development and integration areas. Availability and supported devices depend on the specific project's documented status and agreed scope. |
-| Records and evidence tools | Development work on source preservation, organization, chronology, provenance, transcription, and review. Each capability must be assessed at its identified revision. |
-| Contracting and trades | Available by separate scoped agreement, subject to the work, location, qualifications, required licenses or permits, insurance, and capacity being confirmed for that engagement. |
-| Physical and hardware engineering | Prospective work, including connected devices and physical systems. This is a direction for development, not an announcement of an operational hardware product, manufacturing facility, or licensed engineering practice. |
+## What we do
 
-Explore the [company website](https://evidtech.com/) for published offerings. A concept, prototype,
-demonstration, or public repository is not evidence of production readiness. Product availability,
-compatibility, professional qualifications, acceptance criteria, rights, and maintenance commitments
-must be confirmed for the actual engagement.
+**Websites and business systems.** Through Evident FORGE, we design and modernize websites, shape customer inquiry workflows and develop scoped business tools. Every project starts with an agreed scope, price, responsibilities and delivery plan. Ownership, third-party services and ongoing support are addressed in the order.
 
-## How we work
+**Source and evidence systems.** We develop tools for organizing source records, maintaining provenance, reviewing chronology and supporting human analysis. Evident ICU is in development. Each capability and its limitations must be confirmed for its intended use.
 
-- Preserve originals and distinguish them from derivatives.
-- Separate source-supported facts, observations, interpretations, and uncertainties.
-- Record the version, method, tests, and limitations behind material claims.
-- Protect private records and use synthetic examples in public work.
-- Preserve attribution, third-party rights, and recoverable source history.
-- Keep consequential decisions accountable to authorized people.
+**Civic information.** [AC Civic Record](https://accivicrecord.com/) is an independent public-interest publication operated by Evident Technologies. Its purpose is to make local reporting and civic information accessible and grounded in sources.
 
-## One company, a connected platform
+**Native applications and computing.** We explore native software, connected systems and workstation tools. Availability and supported environments depend on the individual project.
 
-**Evident Forge** brings design studies and software demonstrations into the project conversation.
-An example illustrates an approach; it is not a customer deployment or a promise of an available
-service.
+**Contracting and trades.** Work is considered under a separate agreement, with the applicable qualifications, registration, insurance, location and capacity confirmed for the engagement.
 
-**Evident Platform** is the company's developing foundation for shared application capabilities,
-resource authorization, and accountable workflows. Its civic and evidence capabilities share one
-architecture and Trust Spine; supporting systems do not create separate institutional authorities.
+## One company. One platform. One trust spine.
 
-**Evident ICU and CivicOS** describe evidence and civic capabilities within the unified Platform.
-ICU work is evidence-oriented development focused on source records, organization, chronology,
-provenance, and review history. Availability and suitability require explicit confirmation. Software
-output does not establish legal conclusions, forensic certification, or court acceptance.
+Our platform direction connects shared identity and authorization with source information, human review and accountable action. Products and services develop at their own pace.
 
-## Public repositories
+| Area | Focus | Status |
+| --- | --- | --- |
+| **Evident FORGE** | Websites, design, project delivery and business workflows | Scoped client work and demonstrations |
+| **Evident Platform** | Shared application capabilities and resource authorization | In development |
+| **Evident ICU and CivicOS** | Evidence and civic capabilities, source organization and review | In development |
+| **Evident OS** | Workstation and native-computing development | Development direction |
+| **EDL** | Definitions, language contracts and source lineage | In development |
 
-This organization hosts selected source, documentation, workflow mechanisms, and development
-projects. Read each repository's status, contribution policy, license, and security instructions
-before use. Public visibility does not grant access to connected systems or establish an
-unrestricted reuse license.
+## How we build
 
-External code contributions remain closed unless separately authorized under the applicable
-contribution policy. Public, non-sensitive defect reports and proposals are welcome where the
-repository provides forms. An issue is not an engagement or delivery commitment.
+- **Keep the source.** Preserve original material and distinguish it from derived work.
+- **Make work reviewable.** Record relevant versions, methods, results and limitations.
+- **Respect ownership.** Identify rights, dependencies and handoff terms before delivery.
+- **Protect information.** Limit access to the people and purposes authorized for the work.
+- **Keep people in control.** Make consequential decisions understandable and accountable.
+- **Finish with care.** Agree on scope, test the result and document the handoff.
 
-[Contributing](https://github.com/evident-technologies/.github/blob/main/CONTRIBUTING.md) ·
-[Conduct](https://github.com/evident-technologies/.github/blob/main/CODE_OF_CONDUCT.md) ·
-[Verification](https://github.com/evident-technologies/.github/blob/main/VERIFY.md)
+## Working with this organization
 
-## Contact and private reporting
+Our public repositories contain selected source code, documentation and project information. Check each repository's license, status and contribution instructions before using or contributing to its contents.
 
-| Purpose | Published channel |
-| --- | --- |
-| Business, contracting, and general inquiries | [operations@evidtech.com](mailto:operations@evidtech.com) |
-| Vulnerability reports | [security@evidtech.com](mailto:security@evidtech.com), following the [security policy](https://github.com/evident-technologies/.github/blob/main/SECURITY.md) |
-| Conduct and rights concerns | [legal@evidtech.com](mailto:legal@evidtech.com) |
+External code contributions are closed unless authorized under the applicable contribution policy. Public, non-sensitive issues and proposals are welcome where a repository provides a reporting channel.
 
-Do not post private records, case files, credentials, or vulnerability details to public GitHub
-channels. Start private inquiries with a short description and arrange an appropriate transfer
-channel before sending sensitive material. Response timing is not guaranteed.
+[Contributing](https://github.com/evident-technologies/.github/blob/main/CONTRIBUTING.md) · [Code of conduct](https://github.com/evident-technologies/.github/blob/main/CODE_OF_CONDUCT.md) · [Verification](https://github.com/evident-technologies/.github/blob/main/VERIFY.md)
 
-Public materials provide no legal representation, forensic certification, court-acceptance
-guarantee, government authority, or assurance of professional licensure. Services and
-responsibilities arise from the applicable agreement and verified qualifications.
+## Get in touch
+
+- **Business and project inquiries** — [operations@evidtech.com](mailto:operations@evidtech.com)
+- **Security reports** — [security@evidtech.com](mailto:security@evidtech.com) and our [security policy](https://github.com/evident-technologies/.github/blob/main/SECURITY.md)
+- **Conduct and rights concerns** — [legal@evidtech.com](mailto:legal@evidtech.com)
+
+Please keep confidential records, credentials and vulnerability details out of public issues. Contact us first to arrange an appropriate channel.
 
 ---
 
-<img
-  src="https://raw.githubusercontent.com/evident-technologies/.github/main/profile/assets/evident-mark.svg"
-  alt="Evident Technologies logo"
-  width="64"
-  height="64"
-/>
-
-Evident Technologies LLC · New Jersey, United States
+<p align="center">Evident Technologies LLC · New Jersey, United States</p>
