@@ -1,0 +1,64 @@
+name: Reusable optical receipt replay
+
+on:
+  workflow_call:
+    inputs:
+      verifier-generator:
+        description: Caller-owned Node entry point for exporting the offline verifier.
+        required: true
+        type: string
+      replay-script:
+        description: Caller-owned Node browser replay entry point.
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  optical-receipt-replay:
+    name: Optical receipt replay on ${{ matrix.image }}
+    runs-on: ${{ matrix.image }}
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        image: [ubuntu-22.04, ubuntu-24.04]
+    steps:
+      - name: Check out caller source
+        uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
+
+      - name: Set up the caller's pinned Node runtime
+        uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version-file: .node-version
+          package-manager-cache: false
+
+      - name: Install exact source dependencies and replay driver
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -x /usr/bin/google-chrome
+          npm ci --ignore-scripts --no-audit --no-fund
+          npm install --prefix "$RUNNER_TEMP/optical-playwright" --ignore-scripts --no-audit --no-fund --no-save --no-package-lock playwright@1.65.0-alpha-2026-10-30
+
+      - name: Rebuild the offline verifier and replay pinned receipts
+        shell: bash
+        env:
+          GENERATOR: ${{ inputs.verifier-generator }}
+          REPLAY_SCRIPT: ${{ inputs.replay-script }}
+        run: |
+          set -euo pipefail
+          for entry in "$GENERATOR" "$REPLAY_SCRIPT"; do
+            [[ "$entry" =~ ^[A-Za-z0-9_][A-Za-z0-9_./-]*\.mjs$ ]]
+            [[ "/$entry/" != *"/../"* ]]
+            [[ "$(realpath "$entry")" == "$GITHUB_WORKSPACE/"* ]]
+            test -f "$entry"
+          done
+          verifier="$RUNNER_TEMP/optical-verifier"
+          playwright="$RUNNER_TEMP/optical-playwright/node_modules/playwright/index.mjs"
+          node "./$GENERATOR" --offline-verifier "$verifier"
+          node "./$REPLAY_SCRIPT" "$playwright" "$verifier"
