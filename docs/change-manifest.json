@@ -33,6 +33,11 @@
       "sha256": "b50b4d3cd5aa51182e846de4bd5c4714cfe0928c49240cd4740e7be1490645dc"
     },
     {
+      "path": ".github/workflows/optical-receipt-replay.yml",
+      "change": "added",
+      "sha256": "5564421b17293a630336da1b439d16a480b19f98d44d19b1176d398c4b4e8bfb"
+    },
+    {
       "path": ".github/workflows/polyglot-ci-qualification.yml",
       "change": "added",
       "sha256": "b9ce10e5ec7eb87279804aea752b4c85c1cb168002a8a8dccdd9ff47b834cbeb"
