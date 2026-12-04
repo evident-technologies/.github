@@ -12,6 +12,15 @@ We aim to build useful systems that people can understand, maintain, and verify.
 preservation, clear ownership, careful handling of information, and accountable human decisions
 guide the work.
 
+## Founder and related work
+
+[Devon Tyler Barber](https://github.com/devontyler) founded Evident Technologies LLC and
+[Tillerstead LLC](https://github.com/tillerstead), a separate New Jersey trade business.
+Evident provides technology support for Tillerstead’s website. The FORGE portfolio shows how a
+contractor can route a tile inquiry to the person who checks the layout and measurements.
+
+[See the work](https://evidtech.com/forge/client-previews/) · [Discuss a website project](https://evidtech.com/forge/business-website/)
+
 ## Work and direction
 
 | Area | Scope and availability |
