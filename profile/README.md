@@ -6,7 +6,7 @@ Clear systems. Accountable technology.
 
 Evident Technologies LLC is a founder-led company based in New Jersey, United States. Our work spans
 digital engineering and practical project delivery: software, websites, native applications,
-connected systems, and contracting and trades by scoped agreement.
+connected systems, plus specialized construction and trades by scoped agreement.
 
 We aim to build useful systems that people can understand, maintain, and verify. Source
 preservation, clear ownership, careful handling of information, and accountable human decisions
