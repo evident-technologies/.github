@@ -1,6 +1,6 @@
 <!-- README-STUDIO:BEGIN -->
 
-<p><a href="../VERIFY.md">Verification guide</a> · <a href="../README.md">Repository overview</a></p>
+<p align="center"><a href="../VERIFY.md">Verification guide</a> &nbsp;·&nbsp; <a href="../README.md">Repository overview</a></p>
 
 <!-- README-STUDIO:END -->
 

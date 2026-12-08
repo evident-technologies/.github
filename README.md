@@ -1,6 +1,6 @@
 <!-- README-STUDIO:BEGIN -->
 
-<p><a href="profile/README.md">Organization profile</a> · <a href="brand/README.md">Brand guide</a> · <a href="CONTRIBUTING.md">Contributing</a></p>
+<p align="center"><a href="profile/README.md">Organization profile</a> &nbsp;·&nbsp; <a href="brand/README.md">Brand guide</a> &nbsp;·&nbsp; <a href="CONTRIBUTING.md">Contributing</a></p>
 
 <!-- README-STUDIO:END -->
 
@@ -16,7 +16,7 @@ websites, original design, contracting-related software, and business workflows.
 direction is one company, one Platform, one Trust Spine, and many products. Individual capabilities
 retain their own purpose and development status.
 
-[Company website](https://evidtech.com/) · [Discuss a project](https://evidtech.com/contact/) ·
+[Company website](https://evidtech.com/) &nbsp;·&nbsp; [Discuss a project](https://evidtech.com/contact/) &nbsp;·&nbsp;
 [Organization profile](profile/README.md)
 
 Human dignity. Disciplined engineering. Verifiable work.

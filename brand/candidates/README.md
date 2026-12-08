@@ -1,6 +1,6 @@
 <!-- README-STUDIO:BEGIN -->
 
-<p><a href="#direction-a-strata">Direction A proposal</a> · <a href="#direction-b-span">Direction B proposal</a> · <a href="#source-and-use">Source and use</a></p>
+<p align="center"><a href="#direction-a-strata">Direction A proposal</a> &nbsp;·&nbsp; <a href="#direction-b-span">Direction B proposal</a> &nbsp;·&nbsp; <a href="#source-and-use">Source and use</a></p>
 
 <!-- README-STUDIO:END -->
 
@@ -18,8 +18,8 @@ becoming a usable structure. The geometry is authored on a 64-unit grid, with a 
 and 10-unit bands. This is an aesthetic analogy, not measured natural geometry. The open silhouette
 removes the historical shield, node, and certification-like check.
 
-[Light lockup](candidate-a-lockup-light.svg) · [Dark lockup](candidate-a-lockup-dark.svg) ·
-[Mark](candidate-a-mark.svg) · [Monochrome](candidate-a-mono.svg) ·
+[Light lockup](candidate-a-lockup-light.svg) &nbsp;·&nbsp; [Dark lockup](candidate-a-lockup-dark.svg) &nbsp;·&nbsp;
+[Mark](candidate-a-mark.svg) &nbsp;·&nbsp; [Monochrome](candidate-a-mono.svg) &nbsp;·&nbsp;
 [Reversed](candidate-a-reversed.svg)
 
 ## Direction B: Span
@@ -29,8 +29,8 @@ between source and delivery. It shares the company's proposed typographic hierar
 Strata but changes the structure of the mark. Geometry is authored on the same 64-unit grid; it does
 not depict a seal, government insignia, or third-party logo.
 
-[Light lockup](candidate-b-lockup-light.svg) · [Dark lockup](candidate-b-lockup-dark.svg) ·
-[Mark](candidate-b-mark.svg) · [Monochrome](candidate-b-mono.svg) ·
+[Light lockup](candidate-b-lockup-light.svg) &nbsp;·&nbsp; [Dark lockup](candidate-b-lockup-dark.svg) &nbsp;·&nbsp;
+[Mark](candidate-b-mark.svg) &nbsp;·&nbsp; [Monochrome](candidate-b-mono.svg) &nbsp;·&nbsp;
 [Reversed](candidate-b-reversed.svg)
 
 ## Source and use

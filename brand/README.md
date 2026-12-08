@@ -1,6 +1,6 @@
 <!-- README-STUDIO:BEGIN -->
 
-<p><a href="manifest.json">Identity manifest</a> · <a href="tokens.json">Color tokens</a></p>
+<p align="center"><a href="manifest.json">Identity manifest</a> &nbsp;·&nbsp; <a href="tokens.json">Color tokens</a></p>
 
 <!-- README-STUDIO:END -->
 

@@ -1,6 +1,6 @@
 <!-- README-STUDIO:BEGIN -->
 
-<p><a href="#work-and-direction">Work and direction</a> · <a href="#how-we-work">How we work</a></p>
+<p align="center"><a href="#work-and-direction">Work and direction</a> &nbsp;·&nbsp; <a href="#how-we-work">How we work</a></p>
 
 <!-- README-STUDIO:END -->
 
@@ -25,7 +25,7 @@ guide the work.
 Evident provides technology support for Tillerstead’s website. The FORGE portfolio shows how a
 contractor can route a tile inquiry to the person who checks the layout and measurements.
 
-[See the work](https://evidtech.com/forge/client-previews/) · [Discuss a website project](https://evidtech.com/forge/business-website/)
+[See the work](https://evidtech.com/forge/client-previews/) &nbsp;·&nbsp; [Discuss a website project](https://evidtech.com/forge/business-website/)
 
 ## Work and direction
 
@@ -77,8 +77,8 @@ External code contributions remain closed unless separately authorized under the
 contribution policy. Public, non-sensitive defect reports and proposals are welcome where the
 repository provides forms. An issue is not an engagement or delivery commitment.
 
-[Contributing](https://github.com/evident-technologies/.github/blob/main/CONTRIBUTING.md) ·
-[Conduct](https://github.com/evident-technologies/.github/blob/main/CODE_OF_CONDUCT.md) ·
+[Contributing](https://github.com/evident-technologies/.github/blob/main/CONTRIBUTING.md) &nbsp;·&nbsp;
+[Conduct](https://github.com/evident-technologies/.github/blob/main/CODE_OF_CONDUCT.md) &nbsp;·&nbsp;
 [Verification](https://github.com/evident-technologies/.github/blob/main/VERIFY.md)
 
 ## Contact and private reporting
