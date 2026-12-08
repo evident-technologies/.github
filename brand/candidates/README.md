@@ -1,3 +1,9 @@
+<!-- README-STUDIO:BEGIN -->
+
+<p><a href="#direction-a-strata">Direction A proposal</a> · <a href="#direction-b-span">Direction B proposal</a> · <a href="#source-and-use">Source and use</a></p>
+
+<!-- README-STUDIO:END -->
+
 # Identity candidates for founder review
 
 **Status: PROPOSED / UNAPPROVED.** No candidate is a permanent corporate mark, trademark clearance,
