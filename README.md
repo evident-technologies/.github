@@ -1,3 +1,9 @@
+<!-- README-STUDIO:BEGIN -->
+
+<p><a href="profile/README.md">Organization profile</a> · <a href="brand/README.md">Brand guide</a> · <a href="CONTRIBUTING.md">Contributing</a></p>
+
+<!-- README-STUDIO:END -->
+
 # Evident Technologies LLC
 
 Clear systems. Accountable technology.

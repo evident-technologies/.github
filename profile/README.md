@@ -1,3 +1,9 @@
+<!-- README-STUDIO:BEGIN -->
+
+<p><a href="#work-and-direction">Work and direction</a> · <a href="#how-we-work">How we work</a></p>
+
+<!-- README-STUDIO:END -->
+
 # Evident Technologies LLC
 
 Clear systems. Accountable technology.

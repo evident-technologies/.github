@@ -75,7 +75,7 @@
     {
       "path": "README.md",
       "change": "added",
-      "sha256": "7b7e0906d476dde98833902f2e7fb96cd92813cd2fd707cf2c396884209a969f"
+      "sha256": "1ef160bd65c3d6aa31f27fb8296cbded473e46d1b79d0a69baa818463867ea50"
     },
     {
       "path": "SECURITY.md",
@@ -100,7 +100,7 @@
     {
       "path": "brand/README.md",
       "change": "modified",
-      "sha256": "bcb1ad25233827719f046c08056741f11968ff2bbc27c53f80c723837d8a12ef"
+      "sha256": "e5b6d588fc076fd93c153086b0aa2f024e9b65c7d81feac81162fb1d8dec306f"
     },
     {
       "path": "brand/brand.css",
@@ -285,12 +285,12 @@
     {
       "path": "profile/README.md",
       "change": "modified",
-      "sha256": "a9c5066dbf67d825f0c8593ef790a797ec4c74bcbc6f83e867dc75e6eb9441d2"
+      "sha256": "921ec0e1890c7502337d692b6862c06b56586660bffcdf232216b2175d7ddc13"
     },
     {
       "path": "scripts/README.md",
       "change": "modified",
-      "sha256": "c51ffeb8e809c605f2d793b45558fbedc63a3f139b742721a6ef66ca70fcf291"
+      "sha256": "a517eb4a4105a81f4f2cf25088b20144b23d4cd40ad9d9380cecd226a404e902"
     },
     {
       "path": "scripts/test-approved-integration.py",
