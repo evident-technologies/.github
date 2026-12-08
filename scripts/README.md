@@ -1,3 +1,9 @@
+<!-- README-STUDIO:BEGIN -->
+
+<p align="center"><a href="../VERIFY.md">Verification guide</a> &nbsp;·&nbsp; <a href="../README.md">Repository overview</a></p>
+
+<!-- README-STUDIO:END -->
+
 # Repository scripts
 
 Run these commands from the repository root. Use these source checks within the existing approved

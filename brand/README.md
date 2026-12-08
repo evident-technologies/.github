@@ -1,3 +1,9 @@
+<!-- README-STUDIO:BEGIN -->
+
+<p align="center"><a href="manifest.json">Identity manifest</a> &nbsp;·&nbsp; <a href="tokens.json">Color tokens</a></p>
+
+<!-- README-STUDIO:END -->
+
 # Corporate identity source
 
 Owner: Evident Technologies LLC. Existing artwork is preserved for compatibility; no verified

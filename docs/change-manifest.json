@@ -75,7 +75,7 @@
     {
       "path": "README.md",
       "change": "added",
-      "sha256": "7b7e0906d476dde98833902f2e7fb96cd92813cd2fd707cf2c396884209a969f"
+      "sha256": "0491446a7cd89ef3411e2733b9d25cb5ce41e73690abc9ab7733539b973c17a0"
     },
     {
       "path": "SECURITY.md",
@@ -100,7 +100,7 @@
     {
       "path": "brand/README.md",
       "change": "modified",
-      "sha256": "bcb1ad25233827719f046c08056741f11968ff2bbc27c53f80c723837d8a12ef"
+      "sha256": "7825dc9fad8831b2065559be99b53c10b9569f004973bdc4b99b03d8181076d1"
     },
     {
       "path": "brand/brand.css",
@@ -110,7 +110,7 @@
     {
       "path": "brand/candidates/README.md",
       "change": "added",
-      "sha256": "6e635595edc680d999424ff7fb866fee1739e039c2922337de5bdc18879d42d8"
+      "sha256": "48484f1aa66ae824db6269579e392e5b58bf3f27977951cb167d445f5b07abb6"
     },
     {
       "path": "brand/candidates/candidate-a-lockup-dark.svg",
@@ -285,12 +285,12 @@
     {
       "path": "profile/README.md",
       "change": "modified",
-      "sha256": "a9c5066dbf67d825f0c8593ef790a797ec4c74bcbc6f83e867dc75e6eb9441d2"
+      "sha256": "362558a2aa8f27726ba10c0dfe6ea911899add888d367f06ad47702dffaab53c"
     },
     {
       "path": "scripts/README.md",
       "change": "modified",
-      "sha256": "c51ffeb8e809c605f2d793b45558fbedc63a3f139b742721a6ef66ca70fcf291"
+      "sha256": "7b7bb56a226b2c4102394c60e299d8508d0770a1e6f878fb31a5c23e836f48dd"
     },
     {
       "path": "scripts/test-approved-integration.py",
