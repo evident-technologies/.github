@@ -43,6 +43,18 @@
         112
       ],
       "origin": "New editable vector illustration of continuous honed charcoal granite and integral gold trim. No external dependencies."
+    },
+    {
+      "path": "evident-titanium-heading.webp",
+      "sha256": "0ddceed0627b2c9f8b0d6c1a9b833e3e45279f01d1414a651604a7bda85c94db",
+      "gitBlob": "777954e4820ba5190be03f60ec268a1bf299ad6c",
+      "bytes": 17144,
+      "intrinsic": [
+        1200,
+        300
+      ],
+      "origin": "Display heading derivative of the approved titanium artwork, with the company name, positioning and principles in bright white over the dark left side. Original masthead retained.",
+      "policy": "Single 4:1 proportional image in the Markdown H1 with complete alt text. Native README width only; no CSS overlay, stretching, remote fonts or third-party dependency."
     }
   ]
 }

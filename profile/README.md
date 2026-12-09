@@ -1,10 +1,7 @@
-# Evident Technologies LLC
+# <img src="assets/evident-titanium-heading.webp" width="1200" alt="Evident Technologies LLC. Clear systems. Accountable technology. Human dignity. Disciplined engineering. Verifiable work." />
 
-Clear systems. Accountable technology.
-
-![Abstract brushed titanium planes with a recessed gold inlay](assets/evident-titanium-masthead.webp)
-
-**Human dignity. Disciplined engineering. Verifiable work.**
+Building accountable software, developer tools, and infrastructure for evidence and business
+operations. Traceable, accessible, human-controlled.
 
 Evident Technologies LLC is a founder-led company based in New Jersey, United States. We develop
 software, websites, business systems, native applications, and connected computing tools. Specialized
