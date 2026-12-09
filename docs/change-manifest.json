@@ -100,7 +100,7 @@
     {
       "path": "brand/README.md",
       "change": "modified",
-      "sha256": "bcb1ad25233827719f046c08056741f11968ff2bbc27c53f80c723837d8a12ef"
+      "sha256": "a59b66181b8569f438d3c17cc96d16b3da1e8e4b9c6ecca943fc2741d0245b94"
     },
     {
       "path": "brand/brand.css",
@@ -285,7 +285,32 @@
     {
       "path": "profile/README.md",
       "change": "modified",
-      "sha256": "c5b0c64606cbb0f52910295513c05f44dab345b17722cf4b7ce1d5c06c5f1e67"
+      "sha256": "cd18ff776672f82bf09f39c73809e86e4d07df50b8af39f022ffb862fd55e0e5"
+    },
+    {
+      "path": "profile/assets/evident-corporate-seal.webp",
+      "change": "added",
+      "sha256": "c7e73f18a13e5e2703bb4455817ec4d848611b968d498514abab5a596612bb23"
+    },
+    {
+      "path": "profile/assets/evident-platform-direction.svg",
+      "change": "added",
+      "sha256": "28094b5121d79dd82227f4cba6c12be7cae96f876d49bb564894ecfd45285707"
+    },
+    {
+      "path": "profile/assets/evident-stone-footer.svg",
+      "change": "added",
+      "sha256": "80d0ee77ccfcdf81727ce9b07d0a4525dfdbd93f6ed6747e2c14da39ab5b5dd4"
+    },
+    {
+      "path": "profile/assets/evident-titanium-masthead.webp",
+      "change": "added",
+      "sha256": "678cb9354fedae4250aa8fd34126906c05a06459df0010bcde097757a77e0fa1"
+    },
+    {
+      "path": "profile/assets/media-provenance.json",
+      "change": "added",
+      "sha256": "8298f5fdbacb0e9107aeeedc1ee8fff9583a4aa22aec234cfdb13d160aaece2e"
     },
     {
       "path": "scripts/README.md",
