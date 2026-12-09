@@ -285,7 +285,7 @@
     {
       "path": "profile/README.md",
       "change": "modified",
-      "sha256": "cd18ff776672f82bf09f39c73809e86e4d07df50b8af39f022ffb862fd55e0e5"
+      "sha256": "421731ed7e2414fe9aa86e2a949f53fc804b46f9ce5dc0eca9a6a75979746841"
     },
     {
       "path": "profile/assets/evident-corporate-seal.webp",
@@ -303,6 +303,11 @@
       "sha256": "80d0ee77ccfcdf81727ce9b07d0a4525dfdbd93f6ed6747e2c14da39ab5b5dd4"
     },
     {
+      "path": "profile/assets/evident-titanium-heading.webp",
+      "change": "added",
+      "sha256": "0ddceed0627b2c9f8b0d6c1a9b833e3e45279f01d1414a651604a7bda85c94db"
+    },
+    {
       "path": "profile/assets/evident-titanium-masthead.webp",
       "change": "added",
       "sha256": "678cb9354fedae4250aa8fd34126906c05a06459df0010bcde097757a77e0fa1"
@@ -310,7 +315,7 @@
     {
       "path": "profile/assets/media-provenance.json",
       "change": "added",
-      "sha256": "8298f5fdbacb0e9107aeeedc1ee8fff9583a4aa22aec234cfdb13d160aaece2e"
+      "sha256": "197950305bb99dab466cd63e5443f7a1e5aa2bc92df1448a5793cc3853dd7649"
     },
     {
       "path": "scripts/README.md",
