@@ -4,13 +4,13 @@ Clear systems. Accountable technology.
 
 **Human dignity. Disciplined engineering. Verifiable work.**
 
-Evident Technologies LLC is a founder-led company based in New Jersey, United States. Our work spans
-digital engineering and practical project delivery: software, websites, native applications,
-connected systems, plus specialized construction and trades by scoped agreement.
+Evident Technologies LLC is a founder-led company based in New Jersey, United States. We develop
+software, websites, business systems, native applications, and connected computing tools. We also
+consider specialized construction and trade work under separate, scoped agreements.
 
-We aim to build useful systems that people can understand, maintain, and verify. Source
-preservation, clear ownership, careful handling of information, and accountable human decisions
-guide the work.
+Our mission is to build useful systems that people can understand, own, maintain, and verify.
+Source preservation, clear ownership, careful handling of information, and accountable human
+decisions guide the work.
 
 ## Founder and related work
 
@@ -18,6 +18,8 @@ guide the work.
 [Tillerstead LLC](https://github.com/tillerstead), a separate New Jersey trade business.
 Evident provides technology support for Tillerstead’s website. The FORGE portfolio shows how a
 contractor can route a tile inquiry to the person who checks the layout and measurements.
+The founder's [personal application roadmap](https://github.com/devontyler) is distinct from
+company products and their release decisions.
 
 [See the work](https://evidtech.com/forge/client-previews/) · [Discuss a website project](https://evidtech.com/forge/business-website/)
 
@@ -34,7 +36,8 @@ contractor can route a tile inquiry to the person who checks the layout and meas
 Explore the [company website](https://evidtech.com/) for published offerings. A concept, prototype,
 demonstration, or public repository is not evidence of production readiness. Product availability,
 compatibility, professional qualifications, acceptance criteria, rights, and maintenance commitments
-must be confirmed for the actual engagement.
+must be confirmed for the actual engagement. Development projects are not announced as launched
+or commercially available without a verified release decision.
 
 ## How we work
 
@@ -77,6 +80,9 @@ repository provides forms. An issue is not an engagement or delivery commitment.
 
 ## Contact and private reporting
 
+Start with the [company website](https://evidtech.com/) for project inquiries and an agreed scope.
+Use the following published channels for direct contact and private reporting.
+
 | Purpose | Published channel |
 | --- | --- |
 | Business, contracting, and general inquiries | [operations@evidtech.com](mailto:operations@evidtech.com) |
@@ -92,12 +98,5 @@ guarantee, government authority, or assurance of professional licensure. Service
 responsibilities arise from the applicable agreement and verified qualifications.
 
 ---
-
-<img
-  src="https://raw.githubusercontent.com/evident-technologies/.github/main/profile/assets/evident-mark.svg"
-  alt="Evident Technologies logo"
-  width="64"
-  height="64"
-/>
 
 Evident Technologies LLC · New Jersey, United States
