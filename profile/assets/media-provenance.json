@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "scope": "Corporate GitHub profile artwork; not a product release or permanent brand replacement.",
+  "rights": "All legally protectable rights reserved by their respective owners. No new reuse license. Existing rights, GitHub terms, and third-party rights unaffected. No exclusive rights asserted in generic or purely AI-generated elements.",
+  "assets": [
+    {
+      "path": "evident-corporate-seal.webp",
+      "sha256": "c7e73f18a13e5e2703bb4455817ec4d848611b968d498514abab5a596612bb23",
+      "gitBlob": "110cfa11ef6f8c2f27eb8ecf0e3ff59c70a2d6d8",
+      "bytes": 439668,
+      "intrinsic": [
+        648,
+        637
+      ],
+      "origin": "Approved original corporate footer seal retained by founder on 2026-10-27; exact byte copy.",
+      "policy": "Preserve original raster; no recoloring, redraw, conversion, or replacement without explicit approval. Centered display at width 144 CSS pixels; no certification or government affiliation implied."
+    },
+    {
+      "path": "evident-titanium-masthead.webp",
+      "sha256": "678cb9354fedae4250aa8fd34126906c05a06459df0010bcde097757a77e0fa1",
+      "gitBlob": "f4a56370431206985d97a008ebad8faaad006935",
+      "bytes": 7286,
+      "intrinsic": [
+        800,
+        200
+      ],
+      "origin": "Display-optimized derivative of approved 1600 x 400 AI-generated titanium study. Full-resolution PNG retained separately."
+    },
+    {
+      "path": "evident-platform-direction.svg",
+      "sha256": "28094b5121d79dd82227f4cba6c12be7cae96f876d49bb564894ecfd45285707",
+      "intrinsic": [
+        1200,
+        720
+      ],
+      "origin": "Approved editable conceptual platform diagram based on public company terminology; not implemented topology."
+    },
+    {
+      "path": "evident-stone-footer.svg",
+      "sha256": "80d0ee77ccfcdf81727ce9b07d0a4525dfdbd93f6ed6747e2c14da39ab5b5dd4",
+      "intrinsic": [
+        1200,
+        112
+      ],
+      "origin": "New editable vector illustration of continuous honed charcoal granite and integral gold trim. No external dependencies."
+    }
+  ]
+}

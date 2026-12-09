@@ -14,8 +14,8 @@ define a second company.
 [Editable identity candidates](candidates/README.md) offer two original geometric directions, each
 with light, dark, monochrome, and lockup sources. They are **unapproved**. Neither candidate is
 activated in the organization profile, an avatar, a package release, or a client surface. The public
-profile uses a text heading and retains a legacy footer mark while artwork approval is unresolved.
-That retained mark does not constitute approval of either candidate or a permanent corporate identity.
+profile uses a text heading and an exact copy of the founder-approved corporate footer seal.
+This scoped display does not approve either candidate or select a permanent replacement identity.
 
 ## Existing asset inventory
 
