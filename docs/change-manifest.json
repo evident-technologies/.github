@@ -34,7 +34,7 @@
     },
     {
       "path": ".github/workflows/museum-glass-artifact-audit.yml",
-      "sha256": "547288709d456ed6da61032ae4ff2c0671d01fbd832330bc93c8a5d4ddff3967"
+      "sha256": "93fa0cdeece57634b6a27c186c60165ff008c170970a24f8f20eb318b376ecfe"
     },
     {
       "path": ".github/workflows/museum-glass-policy-qualification.yml",
@@ -311,11 +311,11 @@
     },
     {
       "path": "scripts/museum-glass-artifact-audit.mjs",
-      "sha256": "895c6b4e6d7aabd9cd1b1d28b7ceb0129067565df7bc21a3d1ef282948b8786d"
+      "sha256": "e94b93b23d8a81b5d01931fe4ddf37174baaa5f14612ebe4668e2d6f739aa4bf"
     },
     {
       "path": "scripts/museum-glass-artifact-audit.test.mjs",
-      "sha256": "8415468029a57b580f845897dc27fbfc940cde71d0fe523158ec1d22e75a386a"
+      "sha256": "1a0d49e1f51df6fdd5406a7f0af25eda970616297298e9c819fe0a21cabefc7e"
     },
     {
       "path": "scripts/README.md",
