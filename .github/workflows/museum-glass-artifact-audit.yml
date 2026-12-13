@@ -1,0 +1,73 @@
+name: Museum Glass Artifact Audit
+
+on:
+  workflow_call:
+    inputs:
+      artifact-name:
+        description: Exact artifact name uploaded by the caller's build job.
+        required: true
+        type: string
+      policy-path:
+        description: Repository-relative path to the public media policy JSON.
+        required: true
+        type: string
+      policy-ref:
+        description: Full 40-character commit SHA of the reviewed Evident shared policy source.
+        required: true
+        type: string
+
+permissions:
+  actions: read
+  contents: read
+
+jobs:
+  audit:
+    name: Audit sealed browser artifact
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Validate pinned policy revision
+        env:
+          POLICY_REF: ${{ inputs.policy-ref }}
+        run: |
+          set -euo pipefail
+          [[ "$POLICY_REF" =~ ^[0-9a-f]{40}$ ]] || {
+            echo "::error::policy-ref must be a full commit SHA"
+            exit 1
+          }
+
+      - name: Check out the caller's exact source revision
+        uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
+        with:
+          repository: ${{ github.repository }}
+          ref: ${{ github.sha }}
+          path: product
+          persist-credentials: false
+
+      - name: Check out the reviewed shared audit implementation
+        uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
+        with:
+          repository: evident-technologies/.github
+          ref: ${{ inputs.policy-ref }}
+          path: .museum-glass-policy
+          persist-credentials: false
+
+      - name: Download the exact build artifact
+        uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # v8
+        with:
+          name: ${{ inputs.artifact-name }}
+          path: ${{ runner.temp }}/museum-glass-artifact
+
+      - name: Inspect downloaded artifact
+        env:
+          POLICY_PATH: ${{ inputs.policy-path }}
+          ARTIFACT_PATH: ${{ runner.temp }}/museum-glass-artifact
+        run: |
+          set -euo pipefail
+          [[ "$POLICY_PATH" != /* && "$POLICY_PATH" != *".."* ]] || {
+            echo "::error::policy-path must be a safe repository-relative path"
+            exit 1
+          }
+          POLICY_FILE="$GITHUB_WORKSPACE/product/$POLICY_PATH"
+          test -f "$POLICY_FILE"
+          node "$GITHUB_WORKSPACE/.museum-glass-policy/scripts/museum-glass-artifact-audit.mjs"             "$ARTIFACT_PATH" "$POLICY_FILE"
