@@ -34,7 +34,7 @@
     },
     {
       "path": ".github/workflows/museum-glass-artifact-audit.yml",
-      "sha256": "49796ce9564c36e118ad7bb93074e44dfe01268086369e480b4505814e1ec824"
+      "sha256": "be7906b9f6e1716e1328efa90f88b8111f1f343b13fb15a450e8dbfd6866e01b"
     },
     {
       "path": ".github/workflows/museum-glass-policy-qualification.yml",
