@@ -69,8 +69,8 @@ def combined():
         for args in [["init", "-q"], ["add", "--all"], ["-c", "user.name=Synthetic qualification", "-c", "user.email=synthetic@example.invalid", "-c", "commit.gpgsign=false", "commit", "-qm", "Temporary integration qualification"]]:
             subprocess.run(["git", "-C", td, *args], check=True, capture_output=True)
         env = {**os.environ, "GIT_ALTERNATE_OBJECT_DIRECTORIES": common + "/objects"}
-        for cmd in [["python3", "scripts/verify-public-source.py"], ["python3", "scripts/test-approved-integration.py"], ["python3", "scripts/test-codeowners.py"], ["python3", "scripts/test-issue-forms.py"], ["python3", "scripts/test-static-shell.py"], ["python3", "scripts/validate-runner-fabric.py"], ["node", "scripts/qualify-secret-scan.cjs"]]:
-            subprocess.run(cmd, cwd=td, env=env, check=True, timeout=90)
+        for cmd in [["python3", "scripts/verify-public-source.py"], ["python3", "scripts/test-approved-integration.py"], ["python3", "scripts/test-codeowners.py"], ["python3", "scripts/test-issue-forms.py"], ["python3", "scripts/test-static-shell.py"], ["python3", "scripts/validate-runner-fabric.py"], ["node", "scripts/qualify-secret-scan.cjs"], ["python3", "scripts/validate-security-control-plane.py"]]:
+            subprocess.run(cmd, cwd=td, env=env, check=True, timeout=900 if cmd[-1] == "scripts/validate-security-control-plane.py" else 90)
     print("Exact combined tree qualification PASS: " + tree)
 
 if __name__ == "__main__":

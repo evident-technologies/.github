@@ -1,5 +1,5 @@
 {
-  "observed_date": "2026-11-13",
+  "observed_date": "2026-12-12",
   "baseline": "743fc9ca2136ed0187f2730d5a736ba7fd88bae9",
   "sources": {
     "S1": "Current owner instructions for this objective, including R1/R1.1/R1.2; no merge permission inferred",
@@ -11,7 +11,9 @@
     "S7": "Owner-requested reconciliation into existing draft PR 28, November 13, 2026; main 0884d789f801c79fba9ad1374a3ed6cc7ac4511e and prior PR c31684e58fd2a526a61641f3e3b127c5a0c68011; no PR merge or deploy.",
     "S8": "Owner-requested static-shell failure repair on existing draft PR 28, November 13, 2026; preserve runner/security boundaries; no merge or deploy.",
     "S9": "Founder pre-merge preparation handoff, November 13, 2026; exact candidate source and local external-Chrome observations; no merge, publication, policy adoption or production permission.",
-    "S10": "Owner-authorized polyglot CI R1 implementation, November 19, 2026; public reusable verification and optional profiles; product source and releases remain with their owners."
+    "S10": "Owner-authorized polyglot CI R1 implementation, November 19, 2026; public reusable verification and optional profiles; product source and releases remain with their owners.",
+    "S11": "Founder-directed Evident Security Control Plane implementation in PR #39, including the dated 55-repository visibility snapshot and current Runtime admission authority.",
+    "S12": "Official GitHub documentation for repository rulesets and self-hosted runner groups; official Cloudflare Wrangler and Terraform provider documentation consulted for the bounded deployment and zone settings."
   },
   "documents": [
     {
@@ -418,6 +420,67 @@
       ],
       "acceptance_criteria": "Matches callable source; no private identifiers or unexecuted coverage claims; selected gates require real evidence.",
       "final_disposition": "SOURCE_IMPLEMENTED; consuming products require their own execution receipts; no production release."
+    },
+    {
+      "path": "docs/SECURITY-CONTROL-PLANE.md",
+      "purpose": "Security governance and repository reconciliation",
+      "intake_classification": "NEW_PROPOSAL",
+      "identified_issue": "The initial control-plane design needed strict GitHub Free plan boundaries, current visibility evidence, and separation between repository visibility and Runtime admission.",
+      "proposed_treatment": "Document public-only Free rulesets, private CI-only guardrails, read-only inventory reconciliation, owner-scoped runners, safe Cloudflare IaC, and explicit activation gates.",
+      "source_authority": [
+        "S1",
+        "S4",
+        "S5",
+        "S11",
+        "S12"
+      ],
+      "acceptance_criteria": "No organization-wide rulesets on Free; private repositories are skipped; unknown protection state fails closed; no provider mutation occurs in validation.",
+      "final_disposition": "REVIEW_PROPOSAL; no organization, runner, credential, Cloudflare or production state activation."
+    },
+    {
+      "path": "docs/RUNNER-OWNER-ISOLATION.md",
+      "purpose": "Per-owner runner registration and execution isolation",
+      "intake_classification": "NEW_PROPOSAL",
+      "identified_issue": "Runner visibility across multiple GitHub owner namespaces could be mistaken for shared runner authority.",
+      "proposed_treatment": "Separate personal repository and organization registration scopes; require ephemeral execution, dedicated hosts, private-only workflow admission, and explicit client isolation.",
+      "source_authority": [
+        "S3",
+        "S4",
+        "S5",
+        "S11",
+        "S12"
+      ],
+      "acceptance_criteria": "No public fork uses self-hosted runners; no runner registration token or shared trust domain is created by this document.",
+      "final_disposition": "REVIEW_PROPOSAL; registration and admission remain separate human-authorized operations."
+    },
+    {
+      "path": "cloudflare/README.md",
+      "purpose": "Cloudflare edge deployment and zone security scope",
+      "intake_classification": "NEW_PROPOSAL",
+      "identified_issue": "Zone-level security changes must not silently alter DNS, Access, HSTS, Workers, Pages or bindings.",
+      "proposed_treatment": "Constrain Terraform to Full strict SSL, HTTPS redirect, TLS 1.2 minimum and explicit custom WAF rules; make reusable deployment workflows opt-in.",
+      "source_authority": [
+        "S4",
+        "S11",
+        "S12"
+      ],
+      "acceptance_criteria": "Modules default disabled, use prevent_destroy, and declare no out-of-scope resource types; deployment requires explicit enablement and scoped secrets.",
+      "final_disposition": "REVIEW_PROPOSAL; no live Cloudflare resources or credentials changed."
+    },
+    {
+      "path": "terraform/github-public-repository-ruleset/README.md",
+      "purpose": "Public-only repository ruleset activation contract",
+      "intake_classification": "NEW_PROPOSAL",
+      "identified_issue": "A Terraform resource must not create or overwrite protection based on a caller-supplied visibility assertion.",
+      "proposed_treatment": "Require live read-only metadata, Organization owner type, verified Free plan, public active repository, existing branch, empty protection and empty ruleset inventory.",
+      "source_authority": [
+        "S4",
+        "S5",
+        "S11",
+        "S12"
+      ],
+      "acceptance_criteria": "Disabled by default; unreadable state fails closed; existing policy is skipped; prevent_destroy blocks accidental removal.",
+      "final_disposition": "REVIEW_PROPOSAL; exact repository activation requires separate reviewed plan and approval."
     }
   ]
 }
