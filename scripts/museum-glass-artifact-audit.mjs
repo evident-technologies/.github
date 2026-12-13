@@ -1,9 +1,12 @@
 #!/usr/bin/env node
 'use strict';
 
-const fs = require('node:fs');
-const path = require('node:path');
-const crypto = require('node:crypto');
+import fs from 'node:fs';
+import path from 'node:path';
+import crypto from 'node:crypto';
+import { fileURLToPath } from 'node:url';
+
+const moduleFile = fileURLToPath(import.meta.url);
 
 const TEXT_EXT = new Set(['.html','.htm','.js','.mjs','.cjs','.css','.json','.txt','.xml','.svg','.webmanifest','.map']);
 const MEDIA_EXT = new Set([
@@ -176,10 +179,11 @@ function auditArtifact(artifactRoot, manifestPath) {
     '- Source maps, source-map references, known secret patterns, client console output, and unclassified media: none detected.'
   ].join('\n') + '\n';
   if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,summary);
+  if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT,'artifact-sha256=' + result.sha256 + '\n');
   return result;
 }
 
-if (require.main === module) {
+if (process.argv[1] && path.resolve(process.argv[1]) === moduleFile) {
   try {
     if (process.argv.length !== 4) fail('USAGE: node museum-glass-artifact-audit.mjs <artifact-directory> <media-policy-json>');
     const result = auditArtifact(process.argv[2],process.argv[3]);
@@ -190,4 +194,4 @@ if (require.main === module) {
     process.exitCode = 1;
   }
 }
-module.exports = { auditArtifact };
+export { auditArtifact };
