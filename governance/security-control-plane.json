@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "authority": {
+    "implementation": "evident-technologies/.github",
+    "runner_identity_and_admission": "evident-technologies/evident-runtime",
+    "runner_observation_and_operations": "evident-technologies/evident-ops",
+    "production_release_authority": "each product repository and its explicitly approved release contract",
+    "this_registry_grants_execution": false
+  },
+  "account_scope": {
+    "primary_user": "devontyler",
+    "observed_owner_namespaces": ["evident-technologies", "tillerstead", "evident-signal"],
+    "verification_required": "Confirm owner/admin authority for each organization before applying organization-level controls. Visibility or membership is not ownership.",
+    "include_collaborations": true,
+    "include_client_projects": true,
+    "runner_federation": "one runner registration and policy boundary per GitHub owner account or organization; no cross-owner runner-group assumption",
+    "client_projects": [],
+    "client_admission": "Explicit per-project authorization required; empty means no client project receives private-runner or deployment access."
+  },
+  "defaults": {
+    "new_repository": "portable",
+    "unlisted_repository": "portable",
+    "fork_or_external_pull_request": "portable-no-secrets",
+    "unknown_identity": "deny-private-runner",
+    "production_deployment": "deny-unless-explicit-product-admission",
+    "private_evidence": "never-on-actions-runners"
+  },
+  "runner_classes": {
+    "portable": {"placement": "GitHub-hosted ubuntu-24.04", "secrets": "none by default"},
+    "org-ci": {"placement": "Evident Runtime shared credential-free CI pool", "admission_source": "evident-runtime/inventory/repository-runner-admission.json", "secrets": "none"},
+    "ci-primary-qualification": {"placement": "Aspire qualification only", "admission_source": "Evident Runtime", "secrets": "none"},
+    "ci-secondary-qualification": {"placement": "ET-WS-02 CI qualification only", "admission_source": "Evident Runtime", "secrets": "none"},
+    "platform-deploy": {"placement": "dedicated Platform production identity", "admission_source": "Evident Runtime plus Platform release guard", "secrets": "environment-scoped only"},
+    "corporate-static-deploy": {"placement": "dedicated corporate static deployment identity", "admission_source": "Evident Runtime exact repository/workflow allowlist", "secrets": "corporate-static environment only"},
+    "owner-isolated-ci": {"placement": "separately registered owner-scoped pool; personal account or each organization has its own runner registration and access policy", "admission_source": "owner-specific Runtime admission and provider access verification", "secrets": "none"},
+    "client-isolated": {"placement": "future dedicated client-specific pool; never shared with internal or other clients", "admission_source": "explicit client authorization record", "secrets": "client-specific environment only"}
+  },
+  "security_invariants": [
+    "No workflow input may choose a privileged runner label or group.",
+    "Self-hosted execution requires both registry admission and matching GitHub runner-group repository/workflow restrictions.",
+    "Fork and external pull-request code never executes on private runners or receives secrets.",
+    "Actions runners never process private evidence, legal source files, personal correspondence, or the private evidence vault.",
+    "Build and test jobs are credential-free; deployment consumes sealed artifacts and is a separate job.",
+    "A collaboration grant does not confer organization administration, runner administration, or production authority.",
+    "Runner groups and registrations are owner-scoped; no pool is presumed to serve another organization or a personal account.",
+    "New repositories are inventoried within the reconciliation cycle and remain portable until explicitly admitted.",
+    "Reconciliation is report-first and never changes permissions, branch rules, runner groups, secrets, or Cloudflare resources."
+  ]
+}

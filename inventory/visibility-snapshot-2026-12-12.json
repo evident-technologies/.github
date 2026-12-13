@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "observed_on": "2026-12-12",
+  "repository_count": 55,
+  "visibility_counts": {
+    "public": 6,
+    "private": 49
+  },
+  "archived_count": 5,
+  "existing_protection_state": "not-probed",
+  "repository_names_redacted": true,
+  "owner_plan_assumptions": {
+    "evident-technologies": "free",
+    "other-owner-scopes": "unknown"
+  },
+  "storage_policy": "This public file contains aggregate counts only. Exact owner/repository names, visibility rows, permissions and protection observations must remain in private authorized storage and be supplied to scripts/reconcile_visibility.py at runtime."
+}
