@@ -33,6 +33,14 @@
       "sha256": "075d6dff96da37dbaff4f2aa6590574c4800e36da4525d3250b4e139270642c5"
     },
     {
+      "path": ".github/workflows/museum-glass-artifact-audit.yml",
+      "sha256": "547288709d456ed6da61032ae4ff2c0671d01fbd832330bc93c8a5d4ddff3967"
+    },
+    {
+      "path": ".github/workflows/museum-glass-policy-qualification.yml",
+      "sha256": "dfe1a95ecd78f4347a20d9bf8c0c31678b47d479aa76eb55ebf994186bf97c48"
+    },
+    {
       "path": ".github/workflows/optical-receipt-replay.yml",
       "change": "added",
       "sha256": "5564421b17293a630336da1b439d16a480b19f98d44d19b1176d398c4b4e8bfb"
@@ -300,6 +308,14 @@
       "path": "README.md",
       "change": "added",
       "sha256": "7b7e0906d476dde98833902f2e7fb96cd92813cd2fd707cf2c396884209a969f"
+    },
+    {
+      "path": "scripts/museum-glass-artifact-audit.mjs",
+      "sha256": "895c6b4e6d7aabd9cd1b1d28b7ceb0129067565df7bc21a3d1ef282948b8786d"
+    },
+    {
+      "path": "scripts/museum-glass-artifact-audit.test.mjs",
+      "sha256": "8415468029a57b580f845897dc27fbfc940cde71d0fe523158ec1d22e75a386a"
     },
     {
       "path": "scripts/README.md",
