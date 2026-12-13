@@ -405,7 +405,7 @@
     {
       "path": "scripts/security-control-plane.py",
       "change": "added",
-      "sha256": "68072fcb77ca83e80810db458eac449731f202fb129b6c18a9860adac9124f5b"
+      "sha256": "f846e94b644ffa6f3496bc8ac011e64c678dc3a146d9b314b5dd994b9142d303"
     },
     {
       "path": "scripts/setup-commit-signing.sh",
