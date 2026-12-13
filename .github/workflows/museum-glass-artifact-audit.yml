@@ -15,6 +15,10 @@ on:
         description: Full 40-character commit SHA of the reviewed Evident shared policy source.
         required: true
         type: string
+    outputs:
+      artifact-sha256:
+        description: SHA-256 digest of the audited artifact inventory.
+        value: ${{ jobs.audit.outputs.artifact-sha256 }}
 
 permissions:
   actions: read
@@ -25,6 +29,8 @@ jobs:
     name: Audit sealed browser artifact
     runs-on: ubuntu-24.04
     timeout-minutes: 10
+    outputs:
+      artifact-sha256: ${{ steps.inspect.outputs.artifact-sha256 }}
     steps:
       - name: Validate pinned policy revision
         env:
@@ -59,6 +65,7 @@ jobs:
           path: ${{ runner.temp }}/museum-glass-artifact
 
       - name: Inspect downloaded artifact
+        id: inspect
         env:
           POLICY_PATH: ${{ inputs.policy-path }}
           ARTIFACT_PATH: ${{ runner.temp }}/museum-glass-artifact
@@ -70,4 +77,5 @@ jobs:
           }
           POLICY_FILE="$GITHUB_WORKSPACE/product/$POLICY_PATH"
           test -f "$POLICY_FILE"
-          node "$GITHUB_WORKSPACE/.museum-glass-policy/scripts/museum-glass-artifact-audit.mjs"             "$ARTIFACT_PATH" "$POLICY_FILE"
+          node "$GITHUB_WORKSPACE/.museum-glass-policy/scripts/museum-glass-artifact-audit.mjs" \
+            "$ARTIFACT_PATH" "$POLICY_FILE"
