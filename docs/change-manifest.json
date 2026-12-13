@@ -8,6 +8,11 @@
       "sha256": "80f5d8a3fd949eee761d542aa895611830c5124dc7a3c9583a4a384f168ee179"
     },
     {
+      "path": ".github/copilot-instructions.md",
+      "change": "modified",
+      "sha256": "b50b4d3cd5aa51182e846de4bd5c4714cfe0928c49240cd4740e7be1490645dc"
+    },
+    {
       "path": ".github/ISSUE_TEMPLATE/bug_report.yml",
       "change": "modified",
       "sha256": "ee25c22046cb0cb14711ae619c4a5f80fccd67ee28858c49d3dd2b890f61269d"
@@ -25,12 +30,7 @@
     {
       "path": ".github/PULL_REQUEST_TEMPLATE.md",
       "change": "modified",
-      "sha256": "4af65ea7ca15fb3f5e543e72a4be42946e0b870870c8317294d6f09036449420"
-    },
-    {
-      "path": ".github/copilot-instructions.md",
-      "change": "modified",
-      "sha256": "b50b4d3cd5aa51182e846de4bd5c4714cfe0928c49240cd4740e7be1490645dc"
+      "sha256": "075d6dff96da37dbaff4f2aa6590574c4800e36da4525d3250b4e139270642c5"
     },
     {
       "path": ".github/workflows/optical-receipt-replay.yml",
@@ -63,54 +63,9 @@
       "sha256": "643b412a4334cf9832b5139106f12ea701470790c382c9c54cabb7b3565bacfe"
     },
     {
-      "path": "CODE_OF_CONDUCT.md",
-      "change": "modified",
-      "sha256": "dd0252152e5c9f8371a2d196ae8bbc9fee6220ae61f118525d5960e42d5c1002"
-    },
-    {
-      "path": "CONTRIBUTING.md",
-      "change": "modified",
-      "sha256": "083774d4e67b4423bc3ac06d9d63bd836d3dd14e8cf77fa64d5915dce6b5779b"
-    },
-    {
-      "path": "README.md",
-      "change": "added",
-      "sha256": "7b7e0906d476dde98833902f2e7fb96cd92813cd2fd707cf2c396884209a969f"
-    },
-    {
-      "path": "SECURITY.md",
-      "change": "modified",
-      "sha256": "eb3acd30ce950de8206c4e2fa7861accc16408e4d15f147392d7676da8a20c33"
-    },
-    {
-      "path": "SUPPORT.md",
-      "change": "modified",
-      "sha256": "991474a7e0cd2e3f5067ebff2691b1c30065f0b08c5d6fb8d5db6622599285d5"
-    },
-    {
-      "path": "VERIFY.md",
-      "change": "modified",
-      "sha256": "3d96f2bb7225002988e59fc9d6f46c4d3cbe05d9f33dada55e2f927f00f14f75"
-    },
-    {
-      "path": "WORKSPACE.md",
-      "change": "modified",
-      "sha256": "e1cb7f80d422882194f873cf1d9387864b9f7341ca55f87155c8ce85532c6924"
-    },
-    {
-      "path": "brand/README.md",
-      "change": "modified",
-      "sha256": "a59b66181b8569f438d3c17cc96d16b3da1e8e4b9c6ecca943fc2741d0245b94"
-    },
-    {
       "path": "brand/brand.css",
       "change": "modified",
       "sha256": "7bebc050b168f602f78c4bef95c0a8e83036e5127065145f0d32268d36709c9b"
-    },
-    {
-      "path": "brand/candidates/README.md",
-      "change": "added",
-      "sha256": "6e635595edc680d999424ff7fb866fee1739e039c2922337de5bdc18879d42d8"
     },
     {
       "path": "brand/candidates/candidate-a-lockup-dark.svg",
@@ -173,6 +128,11 @@
       "sha256": "04138a169b8e0aa48f5f057e24b6936a22d510951fd3d4a6677f6dd981585f26"
     },
     {
+      "path": "brand/candidates/README.md",
+      "change": "added",
+      "sha256": "6e635595edc680d999424ff7fb866fee1739e039c2922337de5bdc18879d42d8"
+    },
+    {
       "path": "brand/candidates/tokens.json",
       "change": "added",
       "sha256": "52a8f1266cdb0b8ac7080876744da52003f887f686bf80c87b0181adf9f333c8"
@@ -181,6 +141,11 @@
       "path": "brand/manifest.json",
       "change": "modified",
       "sha256": "a090130cc6df74354e194698a616cbd9d06f3700009c807f53e0bb8a459bd7c6"
+    },
+    {
+      "path": "brand/README.md",
+      "change": "modified",
+      "sha256": "a59b66181b8569f438d3c17cc96d16b3da1e8e4b9c6ecca943fc2741d0245b94"
     },
     {
       "path": "brand/source-inventory.json",
@@ -193,14 +158,34 @@
       "sha256": "b9dad417a09d845c18a072ea9aba89ff79c3595f545aeb70520c5a9f4d2ad536"
     },
     {
+      "path": "CODE_OF_CONDUCT.md",
+      "change": "modified",
+      "sha256": "dd0252152e5c9f8371a2d196ae8bbc9fee6220ae61f118525d5960e42d5c1002"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "change": "modified",
+      "sha256": "083774d4e67b4423bc3ac06d9d63bd836d3dd14e8cf77fa64d5915dce6b5779b"
+    },
+    {
       "path": "docs/ACTION-PINS.md",
       "change": "added",
       "sha256": "b4f44539964d206c093585a5670cf2b080a9b9338fe2b815a7dbef1ef06c514e"
     },
     {
+      "path": "docs/change-manifest.json",
+      "change": "added",
+      "sha256": null
+    },
+    {
       "path": "docs/COMPANY.md",
       "change": "added",
       "sha256": "01ce87025f2f9276513a76949dbf0d1a7aa3bad005cec72e739d3cace5330176"
+    },
+    {
+      "path": "docs/documentation-audit.json",
+      "change": "added",
+      "sha256": "435c98b55445171e81420a66ecde9d5aba0c7b669b81d6635c42dd00feb5d13f"
     },
     {
       "path": "docs/DOCUMENTATION-AUDIT.md",
@@ -211,6 +196,10 @@
       "path": "docs/LICENSING.md",
       "change": "added",
       "sha256": "519661be021b5dc2f7d142bcba342eb3b3631713e5ad9fa1a998e8074b2dcca3"
+    },
+    {
+      "path": "docs/MUSEUM-GLASS-VAULT-BASELINE.md",
+      "sha256": "e268b84343c8eccc518c868b88b7bbc43bd41c0af5d7e08dce8c1cb0a4acb297"
     },
     {
       "path": "docs/POLICY-REVIEW.md",
@@ -258,34 +247,19 @@
       "sha256": "27d9fe8087e3539096e111d75a36c2f342ac50f4709dca410c3a8acfc3ecdd7d"
     },
     {
-      "path": "docs/VISUAL-REVIEW.md",
-      "change": "added",
-      "sha256": "8a89783498817b25723de88b0b42333715a684ad17243d0d193f82c1c63bc6bc"
-    },
-    {
-      "path": "docs/change-manifest.json",
-      "change": "added",
-      "sha256": null
-    },
-    {
-      "path": "docs/documentation-audit.json",
-      "change": "added",
-      "sha256": "0909076dcdd74bf124c8d4f179a18a885b59a1eada0e64b8e7e069d65b2fdcae"
-    },
-    {
       "path": "docs/source-inventory.json",
       "change": "added",
       "sha256": "4c4b73241213a374eebbe4659ff55ad5850eab7ea07a656063e031988b14d4cd"
     },
     {
+      "path": "docs/VISUAL-REVIEW.md",
+      "change": "added",
+      "sha256": "8a89783498817b25723de88b0b42333715a684ad17243d0d193f82c1c63bc6bc"
+    },
+    {
       "path": "governance/engineering-profiles.json",
       "change": "added",
       "sha256": "f5b56bb4318ab5dd7bc74abf4b220178157a68a0b3adf3179f683eeb4685ff6b"
-    },
-    {
-      "path": "profile/README.md",
-      "change": "modified",
-      "sha256": "435054f6c713768e01ac38225c04ae4f0fa487f584952d1fc265c183b4a3465c"
     },
     {
       "path": "profile/assets/evident-corporate-seal.webp",
@@ -316,6 +290,16 @@
       "path": "profile/assets/media-provenance.json",
       "change": "added",
       "sha256": "197950305bb99dab466cd63e5443f7a1e5aa2bc92df1448a5793cc3853dd7649"
+    },
+    {
+      "path": "profile/README.md",
+      "change": "modified",
+      "sha256": "435054f6c713768e01ac38225c04ae4f0fa487f584952d1fc265c183b4a3465c"
+    },
+    {
+      "path": "README.md",
+      "change": "added",
+      "sha256": "7b7e0906d476dde98833902f2e7fb96cd92813cd2fd707cf2c396884209a969f"
     },
     {
       "path": "scripts/README.md",
@@ -351,6 +335,26 @@
       "path": "scripts/verify-public-source.py",
       "change": "added",
       "sha256": "6bf65e3212834ee38e155663fcbc73613c06baf26512d3d869263a75ac81739c"
+    },
+    {
+      "path": "SECURITY.md",
+      "change": "modified",
+      "sha256": "eb3acd30ce950de8206c4e2fa7861accc16408e4d15f147392d7676da8a20c33"
+    },
+    {
+      "path": "SUPPORT.md",
+      "change": "modified",
+      "sha256": "991474a7e0cd2e3f5067ebff2691b1c30065f0b08c5d6fb8d5db6622599285d5"
+    },
+    {
+      "path": "VERIFY.md",
+      "change": "modified",
+      "sha256": "3d96f2bb7225002988e59fc9d6f46c4d3cbe05d9f33dada55e2f927f00f14f75"
+    },
+    {
+      "path": "WORKSPACE.md",
+      "change": "modified",
+      "sha256": "e1cb7f80d422882194f873cf1d9387864b9f7341ca55f87155c8ce85532c6924"
     }
   ],
   "reconciliation_main": "0884d789f801c79fba9ad1374a3ed6cc7ac4511e",
