@@ -1,9 +1,9 @@
 {
   "name": "@evident-technologies/brand",
-  "version": "1.0.0",
-  "description": "Evident Technologies institutional brand assets — logos, shield mark, design tokens, and CSS variables.",
+  "version": "2.0.0",
+  "description": "Proposed approved original identity kit; private review only.",
   "license": "UNLICENSED",
-  "private": false,
+  "private": true,
   "homepage": "https://github.com/evident-technologies/.github/tree/main/brand",
   "repository": {
     "type": "git",
@@ -11,21 +11,28 @@
     "directory": "brand"
   },
   "files": [
+    "approved/",
     "*.svg",
-    "*.png",
     "tokens.json",
     "manifest.json",
     "brand.css",
-    "README.md"
+    "README.md",
+    "source-inventory.json"
   ],
   "exports": {
     "./tokens": "./tokens.json",
     "./manifest": "./manifest.json",
     "./css": "./brand.css",
-    "./*": "./*"
+    "./*": "./*",
+    "./approved/*": "./approved/*"
   },
   "publishConfig": {
     "access": "restricted"
   },
-  "keywords": ["evident-technologies", "brand", "logo", "design-tokens"]
+  "keywords": [
+    "evident-technologies",
+    "brand",
+    "logo",
+    "design-tokens"
+  ]
 }

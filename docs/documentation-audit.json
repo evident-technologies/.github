@@ -166,20 +166,6 @@
       "final_disposition": "REVIEW_PROPOSAL; current facts qualified; founder/Manager approval as applicable"
     },
     {
-      "path": "brand/candidates/README.md",
-      "purpose": "Identity candidate selection",
-      "intake_classification": "CURRENT",
-      "identified_issue": "Candidate source is original but unapproved.",
-      "proposed_treatment": "Retain editable variants and exact founder selection gate.",
-      "source_authority": [
-        "S1",
-        "S4",
-        "S7"
-      ],
-      "acceptance_criteria": "No candidate replaces legacy bytes or becomes permanent by documentation.",
-      "final_disposition": "REVIEW_PROPOSAL; current facts qualified; founder/Manager approval as applicable"
-    },
-    {
       "path": "docs/ACTION-PINS.md",
       "purpose": "Observed action manifest format and drift",
       "intake_classification": "ADVISORY_CANDIDATE",

@@ -1,6 +1,111 @@
 {
   "baseline": "743fc9ca2136ed0187f2730d5a736ba7fd88bae9",
-  "retired_assets": [],
+  "retired_assets": [
+    {
+      "path": "brand/candidates/README.md",
+      "sha256": "6e635595edc680d999424ff7fb866fee1739e039c2922337de5bdc18879d42d8"
+    },
+    {
+      "path": "brand/candidates/candidate-a-lockup-dark.svg",
+      "sha256": "24684cb9514d27f794e1a6ef20a9f1d89361bafb51ff6e9852d25e095787af12"
+    },
+    {
+      "path": "brand/candidates/candidate-a-lockup-light.svg",
+      "sha256": "539c1fece9e1b4fc88e033c082b7d348a572a1d68b13726814265fb464d3b8f7"
+    },
+    {
+      "path": "brand/candidates/candidate-a-mark.svg",
+      "sha256": "42d1c85dd14fb89537355fdef405beb6e5efef9c262d8a02a39a41f6bdc30b26"
+    },
+    {
+      "path": "brand/candidates/candidate-a-mono.svg",
+      "sha256": "5f4acabf1613f6f1b6b8111966804eb5722e961da11eb05eb77c10cff958bc5d"
+    },
+    {
+      "path": "brand/candidates/candidate-a-reversed.svg",
+      "sha256": "70425a5c3db4b8671ef774b01c776ac321f48d61c9a7922a049a1e14e1c32669"
+    },
+    {
+      "path": "brand/candidates/candidate-b-lockup-dark.svg",
+      "sha256": "92a0164b19a680d36c89dd48308ddea0a93c244ad1b9c885229e6ee9df1d16a9"
+    },
+    {
+      "path": "brand/candidates/candidate-b-lockup-light.svg",
+      "sha256": "1c49704a202581b72f751375570a69bd582dacf16fb068adf094fc681bfda323"
+    },
+    {
+      "path": "brand/candidates/candidate-b-mark.svg",
+      "sha256": "f2aacdbd2e367aa1d5f29abe4a8e5bd7632e7c95c93bb4656e1b87cf9688b5fc"
+    },
+    {
+      "path": "brand/candidates/candidate-b-mono.svg",
+      "sha256": "4cf60053f6bb5218d60829f25d9c0fa8ede09cbbdd73159e579f6f0d45c7a6a1"
+    },
+    {
+      "path": "brand/candidates/candidate-b-reversed.svg",
+      "sha256": "6414b23f33c46c8df919d836037773e848b169fe2d085b7c7a291cdf2c7699bd"
+    },
+    {
+      "path": "brand/candidates/identity-review.svg",
+      "sha256": "ee3adb10a19be4c61dd8f33211d2ea7b52c5f0dd2081141cb0ca6c709c0894a9"
+    },
+    {
+      "path": "brand/candidates/manifest.json",
+      "sha256": "04138a169b8e0aa48f5f057e24b6936a22d510951fd3d4a6677f6dd981585f26"
+    },
+    {
+      "path": "brand/candidates/tokens.json",
+      "sha256": "52a8f1266cdb0b8ac7080876744da52003f887f686bf80c87b0181adf9f333c8"
+    },
+    {
+      "path": "brand/evident-technologies-brandboard.png",
+      "sha256": "358a904c02d59679b3d1c2060ce12ee3fbc103bff42c684b4398d9649531cb35"
+    },
+    {
+      "path": "brand/evident-technologies-brandboard.svg",
+      "sha256": "60f0c825670d58b5c70ec47604916f1a1aeb937ac062ff2308469e0193c0a0da"
+    },
+    {
+      "path": "brand/evident-technologies-construction.svg",
+      "sha256": "6e0de98119250ac21eeba8540bfbbee344bab78b1b67933364b47ad1f14325ca"
+    },
+    {
+      "path": "brand/evident-technologies-favicon-32.png",
+      "sha256": "dbc496696ab2842098fcacd8e5d70c097bb69b411f1ad0da4d56d497207c1fe8"
+    },
+    {
+      "path": "brand/evident-technologies-icon-512.png",
+      "sha256": "f6c4a4db5497f1fa84258161c44a851239d123717b5bedd7455008245efd728b"
+    },
+    {
+      "path": "brand/evident-technologies-icon-mono.svg",
+      "sha256": "08757c475a534989f5abfee3455ab7976150090c287091366e64bec8974a6bfb"
+    },
+    {
+      "path": "brand/evident-technologies-icon.svg",
+      "sha256": "8f82334c64ea7050d39d13b82f78abb4335c8a111accb98749e7d69924214ba0"
+    },
+    {
+      "path": "brand/evident-technologies-logo-mono.svg",
+      "sha256": "9b16a0f46946dc3bab3baba24a8fd2b7da31e0ecd0f19b104b1c89a20d4eaf2a"
+    },
+    {
+      "path": "brand/evident-technologies-logo-primary.svg",
+      "sha256": "1467e6df3d3f25c5b5131f831b67247a41d6a5fd142661f834d132cbe0fff633"
+    },
+    {
+      "path": "brand/evident-technologies-logo-reversed.svg",
+      "sha256": "1063e2fb0af6f223daec47ba7553c71ec69a640c03e29f630aea79bf1fcad9f0"
+    },
+    {
+      "path": "brand/evident-technologies-logo-stacked.svg",
+      "sha256": "501ed772aa48723ef638ac0a3ae01579557b30e77754bfe4b3c11029d1921eb3"
+    },
+    {
+      "path": "brand/evident-technologies-wordmark.svg",
+      "sha256": "e7c0ecb7d31d8d7743c1f569e5a471bbe500d132889d90332e2b2d222434c2bf"
+    }
+  ],
   "files": [
     {
       "path": ".github/CODEOWNERS",
@@ -75,7 +180,7 @@
     {
       "path": "README.md",
       "change": "added",
-      "sha256": "7b7e0906d476dde98833902f2e7fb96cd92813cd2fd707cf2c396884209a969f"
+      "sha256": "aed1886f0e48ae3c8d3a5983f38bd31d3acd2aa18eb0630874dfc6faf2b8b2b0"
     },
     {
       "path": "SECURITY.md",
@@ -100,7 +205,52 @@
     {
       "path": "brand/README.md",
       "change": "modified",
-      "sha256": "a59b66181b8569f438d3c17cc96d16b3da1e8e4b9c6ecca943fc2741d0245b94"
+      "sha256": "af18595dddad52b6100ac31fd23aed820a273d97807a2206834d599f4d3884d0"
+    },
+    {
+      "path": "brand/approved/corporate-lockup.webp",
+      "change": "added",
+      "sha256": "f0a4bef0df1f86a1d48ce65f959578d3ce2181255dbc341c72781054c502ce9e"
+    },
+    {
+      "path": "brand/approved/corporate-seal.webp",
+      "change": "added",
+      "sha256": "c7e73f18a13e5e2703bb4455817ec4d848611b968d498514abab5a596612bb23"
+    },
+    {
+      "path": "brand/approved/corporate-shield.webp",
+      "change": "added",
+      "sha256": "f5478c42f75098cd7bb424ef58d639123151d56aca9a66a16d5f54d8c4f9bcdd"
+    },
+    {
+      "path": "brand/approved/evident-seal-180.png",
+      "change": "added",
+      "sha256": "8bd70015c90626361244ad1b665b127348d43c9a0e0fdaf698b185778294356f"
+    },
+    {
+      "path": "brand/approved/evident-seal-192.png",
+      "change": "added",
+      "sha256": "d4db43fcafb83603cb07cded4ba6c44e94a378d2784b50bb1d98bc0064d9701a"
+    },
+    {
+      "path": "brand/approved/evident-seal-512.png",
+      "change": "added",
+      "sha256": "770fa36a227ad50e91b6f71e090566c77194401dabd3d41b39fc02bbb93216ed"
+    },
+    {
+      "path": "brand/approved/evident-seal-maskable-512.png",
+      "change": "added",
+      "sha256": "616bd5c0b7b2e86ae5cd24d03e3e24d763962ea9b2fa42a4f6b0ff2a098c646d"
+    },
+    {
+      "path": "brand/approved/evident-social-seal-1200x630.jpg",
+      "change": "added",
+      "sha256": "b5bf9f56ea81219b6d9bca6abbb67c1a29ef6377db4ae70d6b79a253c1a76b35"
+    },
+    {
+      "path": "brand/approved/favicon.ico",
+      "change": "added",
+      "sha256": "3a77ce165df3d78097246040598d8f5f39c6b4420833dea2ce4b066b0ed0371d"
     },
     {
       "path": "brand/brand.css",
@@ -108,84 +258,79 @@
       "sha256": "7bebc050b168f602f78c4bef95c0a8e83036e5127065145f0d32268d36709c9b"
     },
     {
-      "path": "brand/candidates/README.md",
-      "change": "added",
-      "sha256": "6e635595edc680d999424ff7fb866fee1739e039c2922337de5bdc18879d42d8"
+      "path": "brand/evident-technologies-brandboard.png",
+      "change": "deleted",
+      "sha256": "358a904c02d59679b3d1c2060ce12ee3fbc103bff42c684b4398d9649531cb35"
     },
     {
-      "path": "brand/candidates/candidate-a-lockup-dark.svg",
-      "change": "added",
-      "sha256": "24684cb9514d27f794e1a6ef20a9f1d89361bafb51ff6e9852d25e095787af12"
+      "path": "brand/evident-technologies-brandboard.svg",
+      "change": "deleted",
+      "sha256": "60f0c825670d58b5c70ec47604916f1a1aeb937ac062ff2308469e0193c0a0da"
     },
     {
-      "path": "brand/candidates/candidate-a-lockup-light.svg",
-      "change": "added",
-      "sha256": "539c1fece9e1b4fc88e033c082b7d348a572a1d68b13726814265fb464d3b8f7"
+      "path": "brand/evident-technologies-construction.svg",
+      "change": "deleted",
+      "sha256": "6e0de98119250ac21eeba8540bfbbee344bab78b1b67933364b47ad1f14325ca"
     },
     {
-      "path": "brand/candidates/candidate-a-mark.svg",
-      "change": "added",
-      "sha256": "42d1c85dd14fb89537355fdef405beb6e5efef9c262d8a02a39a41f6bdc30b26"
+      "path": "brand/evident-technologies-favicon-32.png",
+      "change": "deleted",
+      "sha256": "dbc496696ab2842098fcacd8e5d70c097bb69b411f1ad0da4d56d497207c1fe8"
     },
     {
-      "path": "brand/candidates/candidate-a-mono.svg",
-      "change": "added",
-      "sha256": "5f4acabf1613f6f1b6b8111966804eb5722e961da11eb05eb77c10cff958bc5d"
+      "path": "brand/evident-technologies-icon-512.png",
+      "change": "deleted",
+      "sha256": "f6c4a4db5497f1fa84258161c44a851239d123717b5bedd7455008245efd728b"
     },
     {
-      "path": "brand/candidates/candidate-a-reversed.svg",
-      "change": "added",
-      "sha256": "70425a5c3db4b8671ef774b01c776ac321f48d61c9a7922a049a1e14e1c32669"
+      "path": "brand/evident-technologies-icon-mono.svg",
+      "change": "deleted",
+      "sha256": "08757c475a534989f5abfee3455ab7976150090c287091366e64bec8974a6bfb"
     },
     {
-      "path": "brand/candidates/candidate-b-lockup-dark.svg",
-      "change": "added",
-      "sha256": "92a0164b19a680d36c89dd48308ddea0a93c244ad1b9c885229e6ee9df1d16a9"
+      "path": "brand/evident-technologies-icon.svg",
+      "change": "deleted",
+      "sha256": "8f82334c64ea7050d39d13b82f78abb4335c8a111accb98749e7d69924214ba0"
     },
     {
-      "path": "brand/candidates/candidate-b-lockup-light.svg",
-      "change": "added",
-      "sha256": "1c49704a202581b72f751375570a69bd582dacf16fb068adf094fc681bfda323"
+      "path": "brand/evident-technologies-logo-mono.svg",
+      "change": "deleted",
+      "sha256": "9b16a0f46946dc3bab3baba24a8fd2b7da31e0ecd0f19b104b1c89a20d4eaf2a"
     },
     {
-      "path": "brand/candidates/candidate-b-mark.svg",
-      "change": "added",
-      "sha256": "f2aacdbd2e367aa1d5f29abe4a8e5bd7632e7c95c93bb4656e1b87cf9688b5fc"
+      "path": "brand/evident-technologies-logo-primary.svg",
+      "change": "deleted",
+      "sha256": "1467e6df3d3f25c5b5131f831b67247a41d6a5fd142661f834d132cbe0fff633"
     },
     {
-      "path": "brand/candidates/candidate-b-mono.svg",
-      "change": "added",
-      "sha256": "4cf60053f6bb5218d60829f25d9c0fa8ede09cbbdd73159e579f6f0d45c7a6a1"
+      "path": "brand/evident-technologies-logo-reversed.svg",
+      "change": "deleted",
+      "sha256": "1063e2fb0af6f223daec47ba7553c71ec69a640c03e29f630aea79bf1fcad9f0"
     },
     {
-      "path": "brand/candidates/candidate-b-reversed.svg",
-      "change": "added",
-      "sha256": "6414b23f33c46c8df919d836037773e848b169fe2d085b7c7a291cdf2c7699bd"
+      "path": "brand/evident-technologies-logo-stacked.svg",
+      "change": "deleted",
+      "sha256": "501ed772aa48723ef638ac0a3ae01579557b30e77754bfe4b3c11029d1921eb3"
     },
     {
-      "path": "brand/candidates/identity-review.svg",
-      "change": "added",
-      "sha256": "ee3adb10a19be4c61dd8f33211d2ea7b52c5f0dd2081141cb0ca6c709c0894a9"
-    },
-    {
-      "path": "brand/candidates/manifest.json",
-      "change": "added",
-      "sha256": "04138a169b8e0aa48f5f057e24b6936a22d510951fd3d4a6677f6dd981585f26"
-    },
-    {
-      "path": "brand/candidates/tokens.json",
-      "change": "added",
-      "sha256": "52a8f1266cdb0b8ac7080876744da52003f887f686bf80c87b0181adf9f333c8"
+      "path": "brand/evident-technologies-wordmark.svg",
+      "change": "deleted",
+      "sha256": "e7c0ecb7d31d8d7743c1f569e5a471bbe500d132889d90332e2b2d222434c2bf"
     },
     {
       "path": "brand/manifest.json",
       "change": "modified",
-      "sha256": "a090130cc6df74354e194698a616cbd9d06f3700009c807f53e0bb8a459bd7c6"
+      "sha256": "5d6487384675d80661e96e6d8271300feadd4a3ad9197dccfade6e19b7a3d464"
+    },
+    {
+      "path": "brand/package.json",
+      "change": "modified",
+      "sha256": "b4d675a1b440d13da2b92eba0567e4839521f72ec381f1a80dff0de2337aaa2f"
     },
     {
       "path": "brand/source-inventory.json",
       "change": "added",
-      "sha256": "39b5cb5b23f6a93405eaedb3c2ce45808464a98b256c37e01f3115aa15cda7d7"
+      "sha256": "dc992b660b44dec80cb7905dc0436678f3093717c144456c6f06bc7fce69a206"
     },
     {
       "path": "brand/tokens.json",
@@ -260,7 +405,7 @@
     {
       "path": "docs/VISUAL-REVIEW.md",
       "change": "added",
-      "sha256": "8a89783498817b25723de88b0b42333715a684ad17243d0d193f82c1c63bc6bc"
+      "sha256": "1eec6ac2271b0c50e39861c675970ed6a624d3fefab76a7db3a627b959297c2c"
     },
     {
       "path": "docs/change-manifest.json",
@@ -270,7 +415,7 @@
     {
       "path": "docs/documentation-audit.json",
       "change": "added",
-      "sha256": "0909076dcdd74bf124c8d4f179a18a885b59a1eada0e64b8e7e069d65b2fdcae"
+      "sha256": "cb1374b899a408a64c058f4aa71cfe82d269ad28491d7e275873fae9989fb99f"
     },
     {
       "path": "docs/source-inventory.json",
@@ -350,7 +495,7 @@
     {
       "path": "scripts/verify-public-source.py",
       "change": "added",
-      "sha256": "6bf65e3212834ee38e155663fcbc73613c06baf26512d3d869263a75ac81739c"
+      "sha256": "fa29b1f4a3d83ac7ea4f7266b8b10d22c9b6f12ebf365d0fceb1e4708a159179"
     }
   ],
   "reconciliation_main": "0884d789f801c79fba9ad1374a3ed6cc7ac4511e",
