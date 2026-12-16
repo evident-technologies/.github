@@ -1,27 +1,34 @@
 {
-  "name": "Evident Technologies \u2014 Brand Assets",
-  "version": "1.0.0",
-  "owner": "evident-technologies",
-  "canonical": "https://github.com/evident-technologies/.github/tree/main/brand",
-  "cdn": "https://cdn.jsdelivr.net/gh/evident-technologies/.github@main/brand/",
-  "raw": "https://raw.githubusercontent.com/evident-technologies/.github/main/brand/",
-  "note": "Compatibility inventory. Existing URL fields are historical locations, not delivery or availability guarantees. Prefer reviewed immutable source revisions; no npm or CDN publication is asserted.",
-  "tokens": "tokens.json",
-  "css": "brand.css",
-  "assets": {
-    "brandboard": "evident-technologies-brandboard.svg",
-    "construction": "evident-technologies-construction.svg",
-    "logoPrimary": "evident-technologies-logo-primary.svg",
-    "logoReversed": "evident-technologies-logo-reversed.svg",
-    "logoStacked": "evident-technologies-logo-stacked.svg",
-    "logoMono": "evident-technologies-logo-mono.svg",
-    "wordmark": "evident-technologies-wordmark.svg",
-    "iconColor": "evident-technologies-icon.svg",
-    "iconMono": "evident-technologies-icon-mono.svg",
-    "usageIcons": "evident-technologies-usage-icons.svg",
-    "avatar512": "evident-technologies-icon-512.png",
-    "favicon32": "evident-technologies-favicon-32.png"
+  "schema": "evident.brand-convergence-candidate/1",
+  "status": "PROPOSED_CONVERGENCE",
+  "legalName": "EVIDENT TECHNOLOGIES LLC",
+  "identity": "approved-original-v1",
+  "palette": {
+    "navy": "#07111f",
+    "gold": "#d6b66f",
+    "ivory": "#f4eee0",
+    "deepGold": "#87601f",
+    "black": "#000000"
   },
-  "status": "EXISTING_ASSETS_APPROVAL_UNVERIFIED",
-  "candidates": "candidates/manifest.json"
+  "assets": {
+    "shield": "approved/corporate-shield.webp",
+    "seal": "approved/corporate-seal.webp",
+    "historicLockup": "approved/corporate-lockup.webp",
+    "appleTouch": "approved/evident-seal-180.png",
+    "app192": "approved/evident-seal-192.png",
+    "app512": "approved/evident-seal-512.png",
+    "maskable512": "approved/evident-seal-maskable-512.png",
+    "social": "approved/evident-social-seal-1200x630.jpg",
+    "faviconIco": "approved/favicon.ico"
+  },
+  "legacyCompatibility": {
+    "css": "brand.css",
+    "tokens": "tokens.json",
+    "decorativeIcons": "evident-technologies-usage-icons.svg",
+    "note": "Do not style new surfaces from these historical values; migrate consumers explicitly before removing or changing public paths."
+  },
+  "sourceInventory": "source-inventory.json",
+  "policy": "Exact bytes retained. No new trademark or license assertion. No package release authorized.",
+  "tokens": "tokens.json",
+  "css": "brand.css"
 }

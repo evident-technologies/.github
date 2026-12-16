@@ -41,7 +41,7 @@ certification, or licensed engineering practice is announced.
 | Project inquiries and delivery | [Services](docs/SERVICES.md) and [support](SUPPORT.md) |
 | Participation and reuse | [Contribution policy](CONTRIBUTING.md) and [conduct](CODE_OF_CONDUCT.md) |
 | Responsible disclosure | [Security policy](SECURITY.md) |
-| Identity sources and approval | [Brand guide](brand/README.md) and [candidate review](brand/candidates/README.md) |
+| Identity sources and approval | [Brand guide](brand/README.md) and [visual review](docs/VISUAL-REVIEW.md) |
 | Technical responsibilities | [Workspace](WORKSPACE.md), [workflows](docs/PRODUCT-WORKFLOW-ARCHITECTURE.md), and [runner boundaries](docs/RUNNER-FABRIC.md) |
 | Claims, rights, and action pins | [Claims and safety](docs/PUBLIC-CLAIMS.md), [licensing](docs/LICENSING.md), and [action-pin observations](docs/ACTION-PINS.md) |
 | Checks and proposed changes | [Verification](VERIFY.md) and [reconstruction review](docs/RECONSTRUCTION-REVIEW.md) |
