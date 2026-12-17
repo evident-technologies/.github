@@ -1,0 +1,20 @@
+{
+  "contract_version": "1.0.0",
+  "core_repository_count": 5,
+  "normative_authority": "evident-technologies/evident-governance-private",
+  "organizations": [
+    "evident-technologies",
+    "evident-signal",
+    "tillerstead"
+  ],
+  "root_control_plane": "evident-technologies/evident-ops/control-plane",
+  "rules": [
+    "no-implicit-cross-organization-secret-sharing",
+    "no-private-evidence-in-general-ci",
+    "no-runtime-event-bus-created-by-mycelium",
+    "one-domain-one-authoritative-deployment-manifest",
+    "all-production-deployments-require-healthcheck-and-rollback",
+    "foundry-is-non-production-until-promotion-contract-passes"
+  ],
+  "shared_package_authority": "evident-technologies/platform/packages"
+}

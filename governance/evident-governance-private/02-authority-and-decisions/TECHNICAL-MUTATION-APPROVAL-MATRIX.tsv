@@ -1,0 +1,17 @@
+operation	default_authority	required_preconditions	rollback_required	current_wave0_status
+inspect	read_only	repository identity and access verified	no	AUTHORIZED
+create_local_audit	read_only_private_output	private audit location verified	yes	AUTHORIZED
+edit_local_planning_files	bounded_local_write	clean convergence lane and exact paths	yes	AUTHORIZED
+stage	exact_path_only	diff review and exclusions recorded	yes	NOT_EXECUTED
+commit	repository_specific	staged stat; staged names; message; verification; risks	yes	NOT_EXECUTED
+push	branch_specific	commit verification and remote identity	yes	NOT_EXECUTED
+open_draft_pr	branch_specific	pushed branch and complete PR body	yes	NOT_EXECUTED
+mark_ready_for_review	explicit_approval	required checks identified	yes	NOT_AUTHORIZED
+merge	explicit_approval	approved PR; checks pass; expected head SHA	yes	NOT_AUTHORIZED
+archive_repository	explicit_repository_approval	history; releases; issues; Pages; packages; dependencies reconciled	yes	NOT_AUTHORIZED
+transfer_repository	explicit_entity_approval	destination ownership; permissions; integrations; rollback verified	yes	NOT_AUTHORIZED
+deploy	explicit_environment_approval	build provenance; environment; release; rollback verified	yes	NOT_AUTHORIZED
+change_dns	explicit_domain_approval	owner; zone; records; TTL; rollback verified	yes	NOT_AUTHORIZED
+change_secrets	explicit_secret_scope_approval	consumer; environment; rotation and rollback verified	yes	NOT_AUTHORIZED
+database_migration	explicit_database_approval	project; environment; schema; backup; rollback verified	yes	NOT_AUTHORIZED
+production_data_change	explicit_data_approval	authorization; backup; audit trail; rollback verified	yes	NOT_AUTHORIZED
