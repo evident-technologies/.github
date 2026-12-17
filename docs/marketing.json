@@ -1,0 +1,91 @@
+{
+  "schema": "evident.marketing/1",
+  "company": {
+    "name": "Evident Technologies LLC",
+    "tagline": "Clear systems. Accountable technology.",
+    "description": "Evident Technologies LLC is an independent, founder-led technology company based in New Jersey, United States. We build practical websites, software, business systems, and digital infrastructure that people can understand, maintain, and verify.",
+    "principles": "Human dignity. Disciplined engineering. Verifiable work.",
+    "location": "New Jersey, United States"
+  },
+  "navigation": [
+    {
+      "label": "Company website",
+      "url": "https://evidtech.com/"
+    },
+    {
+      "label": "Evident Forge",
+      "url": "https://evidtech.com/forge/"
+    },
+    {
+      "label": "Website examples",
+      "url": "https://evidtech.com/forge/client-previews/"
+    },
+    {
+      "label": "Discuss a project",
+      "url": "https://evidtech.com/contact/"
+    }
+  ],
+  "services": [
+    {
+      "name": "Website engineering",
+      "benefit": "Help customers discover, understand, and contact your business.",
+      "scope": "Responsive websites, redesigns, customer inquiry experiences, and maintainable content foundations."
+    },
+    {
+      "name": "Custom software and business systems",
+      "benefit": "Organize information and reduce repetitive work.",
+      "scope": "Web applications, intake workflows, dashboards, integrations, and project-specific automation."
+    },
+    {
+      "name": "Digital infrastructure",
+      "benefit": "Establish a maintainable technical foundation with clear ownership.",
+      "scope": "Hosting and deployment configuration, domain and DNS work, source control, recovery planning, and handoff."
+    },
+    {
+      "name": "Design studies and demonstrations",
+      "benefit": "Explore a direction before committing to a project.",
+      "scope": "Evident Forge studies and working examples used to frame an agreed project scope."
+    }
+  ],
+  "portfolio": {
+    "forge": {
+      "label": "Evident Forge",
+      "url": "https://evidtech.com/forge/",
+      "description": "The company's design and development practice for scoped website work and demonstrations."
+    },
+    "captures": [
+      {
+        "label": "Responsive website examples",
+        "url": "https://evidtech.com/forge/client-previews/",
+        "classification": "synthetic demonstration",
+        "rights": "First-party company demonstration; not a client result or authorization claim."
+      },
+      {
+        "label": "Responsive application workbench",
+        "url": "https://evidtech.com/forge/client-previews/workbench/",
+        "classification": "synthetic demonstration",
+        "rights": "First-party company demonstration; fictional data only."
+      },
+      {
+        "label": "Client Studio",
+        "url": "https://evidtech.com/forge/client-previews/studies/studio/",
+        "classification": "synthetic design study",
+        "rights": "First-party design study; no client identity or client record is published."
+      }
+    ]
+  },
+  "delivery": [
+    "Discover needs and constraints.",
+    "Agree scope, deliverables, responsibilities, and price.",
+    "Review the design direction.",
+    "Build and verify the agreed solution.",
+    "Deliver documented ownership, access, and handoff."
+  ],
+  "inquiry": {
+    "label": "Discuss your project",
+    "url": "https://evidtech.com/contact/",
+    "email": "operations@evidtech.com"
+  },
+  "qualification": "Services are provided under a separate agreement. Availability, qualifications, licenses or permits, insurance, rights, hosting, support, and acceptance criteria must be confirmed for the actual engagement.",
+  "development_note": "Evident Platform, EDL, Evident ICU / CivicOS, Evident OS, Evident Runtime, and Evident Operations remain development or direction areas unless an approved release or service agreement says otherwise."
+}

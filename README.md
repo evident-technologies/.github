@@ -1,54 +1,45 @@
+<!-- EVIDENT-MARKETING:BEGIN -->
+
 # Evident Technologies LLC
 
 Clear systems. Accountable technology.
 
-An independent, founder-led American technology company. Founded in New Jersey.
+Evident Technologies LLC is an independent, founder-led technology company based in New Jersey, United States. We build practical websites, software, business systems, and digital infrastructure that people can understand, maintain, and verify.
 
-Evident Technologies LLC develops practical systems for businesses and people who need to
-understand, maintain, and take responsibility for their work. Our public work brings together
-websites, original design, contracting-related software, and business workflows. The institutional
-direction is one company, one Platform, one Trust Spine, and many products. Individual capabilities
-retain their own purpose and development status.
+[Company website](https://evidtech.com/) · [Evident Forge](https://evidtech.com/forge/) · [Website examples](https://evidtech.com/forge/client-previews/) · [Discuss a project](https://evidtech.com/contact/)
 
-[Company website](https://evidtech.com/) · [Discuss a project](https://evidtech.com/contact/) ·
-[Organization profile](profile/README.md)
+## Corporate directory
 
-Human dignity. Disciplined engineering. Verifiable work.
+The organization profile is the flagship public showroom. [Services](Services/README.md) is the detailed commercial catalog. [Company and capability notes](docs/COMPANY.md), [delivery guidance](docs/SERVICES.md), and [verification](VERIFY.md) provide the governance context.
 
 ## Work with Evident
 
-Website, design, and workflow engagements begin with an agreed scope. Contracting-related tools can
-address intake, estimating, project records, and handoffs after assessment; they are not advertised
-here as a ready-made product suite. Read [services and delivery](docs/SERVICES.md) for the project
-process, accessibility, rights, and handoff expectations.
+| Area | Scope |
+| --- | --- |
+| Website engineering | Responsive websites, redesigns, customer inquiry experiences, and maintainable content foundations. |
+| Custom software and business systems | Web applications, intake workflows, dashboards, integrations, and project-specific automation. |
+| Digital infrastructure | Hosting and deployment configuration, domain and DNS work, source control, recovery planning, and handoff. |
+| Design studies and demonstrations | Evident Forge studies and working examples used to frame an agreed project scope. |
 
-Evident Forge is the company's design and development practice and demonstration surface. Evident
-Platform and Evident ICU remain development work; public examples do not establish production
-availability, certification, or a service commitment. See [products and status](docs/COMPANY.md).
+Services are provided under a separate agreement. Availability, qualifications, licenses or permits, insurance, rights, hosting, support, and acceptance criteria must be confirmed for the actual engagement.
 
-Contracting and trades are available by separate scoped agreement. Confirm work, location,
-qualifications, required licenses or permits, insurance, and capacity for the engagement. Native
-software and connected systems are development and project-specific integration areas. Physical
-and hardware engineering remain prospective; no operational hardware product, facility,
-certification, or licensed engineering practice is announced.
+## Portfolio and status
+
+Explore [Evident Forge](https://evidtech.com/forge/) and [website examples](https://evidtech.com/forge/client-previews/). Public demonstrations are not client authorization, production availability, certification, or a service commitment.
+
+Evident Platform, EDL, Evident ICU / CivicOS, Evident OS, Evident Runtime, and Evident Operations remain development or direction areas unless an approved release or service agreement says otherwise.
 
 ## Navigate this repository
 
-| Need | Source |
-| --- | --- |
-| Public introduction | [Organization profile](profile/README.md) |
-| Company, Platform, FORGE, and ICU | [Company scope](docs/COMPANY.md) |
-| Project inquiries and delivery | [Services](docs/SERVICES.md) and [support](SUPPORT.md) |
-| Participation and reuse | [Contribution policy](CONTRIBUTING.md) and [conduct](CODE_OF_CONDUCT.md) |
-| Responsible disclosure | [Security policy](SECURITY.md) |
-| Identity sources and approval | [Brand guide](brand/README.md) and [candidate review](brand/candidates/README.md) |
-| Technical responsibilities | [Workspace](WORKSPACE.md), [workflows](docs/PRODUCT-WORKFLOW-ARCHITECTURE.md), and [runner boundaries](docs/RUNNER-FABRIC.md) |
-| Claims, rights, and action pins | [Claims and safety](docs/PUBLIC-CLAIMS.md), [licensing](docs/LICENSING.md), and [action-pin observations](docs/ACTION-PINS.md) |
-| Checks and proposed changes | [Verification](VERIFY.md) and [reconstruction review](docs/RECONSTRUCTION-REVIEW.md) |
+Read [the organization profile](profile/README.md), [the commercial catalog](Services/README.md), [the brand guide](brand/README.md), [the contribution policy](CONTRIBUTING.md), [the security policy](SECURITY.md), and [the verification guide](VERIFY.md).
 
-Supported community files supply GitHub defaults only where a repository has no corresponding
-override. Licenses, CODEOWNERS, and workflows are not inherited defaults. `VERIFY.md` and
-`WORKSPACE.md` are ordinary documentation.
+## Project inquiry
+
+[Discuss your project](https://evidtech.com/contact/) · [operations@evidtech.com](mailto:operations@evidtech.com)
+
+Human dignity. Disciplined engineering. Verifiable work.
+
+<!-- EVIDENT-MARKETING:END -->
 
 ## Governance and rights
 
