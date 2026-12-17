@@ -1,0 +1,57 @@
+{
+  "schema": "evident.marketing-assets/1",
+  "source_repository": "Evident-Technologies/.github",
+  "source_revision": "dec8e521f01b184efabe76585274549b499aa9cd",
+  "assets": [
+    {
+      "path": "profile/assets/evident-corporate-seal.webp",
+      "role": "corporate seal",
+      "classification": "approved presentation asset",
+      "sha256": "c7e73f18a13e5e2703bb4455817ec4d848611b968d498514abab5a596612bb23"
+    },
+    {
+      "path": "brand/corporate/corporate-shield.webp",
+      "role": "corporate shield",
+      "classification": "approved presentation asset",
+      "sha256": "f5478c42f75098cd7bb424ef58d639123151d56aca9a66a16d5f54d8c4f9bcdd"
+    },
+    {
+      "path": "profile/assets/evident-titanium-heading.webp",
+      "role": "titanium heading",
+      "classification": "approved presentation asset",
+      "sha256": "0ddceed0627b2c9f8b0d6c1a9b833e3e45279f01d1414a651604a7bda85c94db"
+    },
+    {
+      "path": "profile/assets/evident-wordmark.svg",
+      "role": "wordmark",
+      "classification": "existing corporate brand definition",
+      "sha256": "a0cc3a0623ea612ae0839c89a644b09e634f66be015c8f64a3f599935c1ea514"
+    },
+    {
+      "path": "profile/assets/evident-stone-footer.svg",
+      "role": "granite footer",
+      "classification": "approved presentation asset",
+      "sha256": "80d0ee77ccfcdf81727ce9b07d0a4525dfdbd93f6ed6747e2c14da39ab5b5dd4"
+    },
+    {
+      "path": "Evident-Technologies/evidtech.com:forge/client-previews/studies/previews/studio-desktop.webp",
+      "role": "Client Studio responsive capture",
+      "classification": "synthetic design study",
+      "source_revision": "5950d97865b970f3c1d432f0dcc018899b39c9bd",
+      "rights": "First-party company asset; fictional or synthetic demonstration."
+    },
+    {
+      "path": "Evident-Technologies/evidtech.com:forge/client-previews/workbench/assets/previews/studio.webp",
+      "role": "Forge responsive application capture",
+      "classification": "synthetic demonstration",
+      "source_revision": "5950d97865b970f3c1d432f0dcc018899b39c9bd",
+      "rights": "First-party company asset; fictional or synthetic demonstration."
+    }
+  ],
+  "provenance": {
+    "prepared_utc": "2026-12-17T20:30:00Z",
+    "authorship": "Evident Technologies LLC source repository",
+    "rights": "Company-authored or source-attributed assets; no ownership, trademark, or certification claim is created by this manifest.",
+    "approval_status": "public-safe synchronization candidate; publication remains subject to repository review"
+  }
+}

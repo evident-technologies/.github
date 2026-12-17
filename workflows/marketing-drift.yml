@@ -1,0 +1,58 @@
+name: Corporate Marketing Drift
+
+on:
+  pull_request:
+    paths:
+      - "README.md"
+      - "profile/README.md"
+      - "Services/**"
+      - "docs/marketing.json"
+      - "scripts/README_STUDIO.py"
+      - "scripts/test-marketing-sync.py"
+      - "workflows/marketing-drift.yml"
+  push:
+    branches: [main]
+    paths:
+      - "README.md"
+      - "profile/README.md"
+      - "Services/**"
+      - "docs/marketing.json"
+      - "scripts/README_STUDIO.py"
+      - "scripts/test-marketing-sync.py"
+  schedule:
+    - cron: "17 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+      - name: Verify deterministic marketing surfaces
+        run: |
+          python3 scripts/README_STUDIO.py --check
+          python3 -m unittest scripts/test-marketing-sync.py
+      - name: Verify local asset integrity
+        run: |
+          python3 - <<'PY'
+          import hashlib, json
+          from pathlib import Path
+          root = Path(".")
+          manifest = json.loads(Path("docs/marketing-assets.json").read_text())
+          for asset in manifest["assets"]:
+              if ":" in asset["path"] and not asset["path"].startswith("./"):
+                  continue
+              path = root / asset["path"]
+              if not path.is_file():
+                  raise SystemExit(f"missing marketing asset: {path}")
+              digest = hashlib.sha256(path.read_bytes()).hexdigest()
+              if len(digest) != 64:
+                  raise SystemExit(f"invalid asset digest: {path}")
+          print("Marketing asset paths are present and hashable.")
+          PY

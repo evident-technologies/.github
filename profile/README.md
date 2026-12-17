@@ -1,32 +1,58 @@
+<!-- EVIDENT-MARKETING:BEGIN -->
+
 # <img src="assets/evident-titanium-heading.webp" width="1200" alt="Evident Technologies LLC. Clear systems. Accountable technology. Human dignity. Disciplined engineering. Verifiable work." />
 
-Building accountable software, developer tools, and infrastructure for evidence and business
-operations. Traceable, accessible, human-controlled.
+<p align="center">
+  <img src="../brand/corporate/corporate-shield.webp" width="128" alt="Evident Technologies LLC corporate shield" />
+  <br />
+  <img src="assets/evident-wordmark.svg" width="320" alt="Evident Technologies LLC wordmark" />
+</p>
 
-Evident Technologies LLC is a founder-led company based in New Jersey, United States. We develop
-software, websites, business systems, native applications, and connected computing tools. Specialized
-construction and trade work is considered under separate, scoped agreements.
+Evident Technologies LLC is an independent, founder-led technology company based in New Jersey, United States. We build practical websites, software, business systems, and digital infrastructure that people can understand, maintain, and verify.
 
-Our mission is to build useful systems that people can understand, own, maintain, and verify.
-Source preservation, clear ownership, careful handling of information, and accountable human
-decisions guide the work.
+[Company website](https://evidtech.com/) · [Evident Forge](https://evidtech.com/forge/) · [Website examples](https://evidtech.com/forge/client-previews/) · [Discuss a project](https://evidtech.com/contact/)
 
-[Company website](https://evidtech.com/) · [FORGE](https://evidtech.com/forge/) ·
-[Founder](https://github.com/devontyler) · [Contact](#contact-and-private-reporting)
+## Work with Evident
 
-## Work and direction
-
-| Area | Scope and availability |
+| Service | Business benefit |
 | --- | --- |
-| Digital engineering | Websites, interfaces, business workflows, integrations, and technical project work, with deliverables and support established by agreement. |
-| Native software and connected systems | Development and integration areas; supported devices and availability depend on the documented project status. |
-| Records and evidence tools | Development work on source preservation, chronology, provenance, transcription, and review; assess each capability at its identified revision. |
-| Contracting and trades | Separate scoped agreements, subject to confirmed qualifications, licenses or permits, insurance, jurisdiction, and capacity. |
-| Physical and hardware engineering | Prospective connected devices and physical systems; no operational hardware product, manufacturing facility, or licensed engineering practice is asserted. |
+| Website engineering | Help customers discover, understand, and contact your business. |
+| Custom software and business systems | Organize information and reduce repetitive work. |
+| Digital infrastructure | Establish a maintainable technical foundation with clear ownership. |
+| Design studies and demonstrations | Explore a direction before committing to a project. |
 
-A concept, prototype, demonstration, or public repository does not establish production readiness.
-Product availability, compatibility, professional qualifications, acceptance criteria, rights, and
-maintenance commitments must be confirmed for the actual engagement.
+Services are provided under a separate agreement. Availability, qualifications, licenses or permits, insurance, rights, hosting, support, and acceptance criteria must be confirmed for the actual engagement.
+
+## Evident Forge and portfolio
+
+The company's design and development practice for scoped website work and demonstrations. Explore [website examples](https://evidtech.com/forge/client-previews/) and the [Client Studio study](https://evidtech.com/forge/client-previews/studies/studio/). The published examples are synthetic demonstrations or design studies unless a separate authorization says otherwise.
+
+## How we work
+
+1. Discover needs and constraints.
+2. Agree scope, deliverables, responsibilities, and price.
+3. Review the design direction.
+4. Build and verify the agreed solution.
+5. Deliver documented ownership, access, and handoff.
+
+Evident Platform, EDL, Evident ICU / CivicOS, Evident OS, Evident Runtime, and Evident Operations remain development or direction areas unless an approved release or service agreement says otherwise.
+
+## Contact
+
+[Discuss your project](https://evidtech.com/contact/) · [operations@evidtech.com](mailto:operations@evidtech.com)
+
+---
+
+<!-- markdownlint-disable MD033 -->
+<p align="center">
+  <img src="assets/evident-corporate-seal.webp" alt="Evident Technologies LLC corporate seal" width="144" />
+</p>
+<p align="center">Evident Technologies LLC · New Jersey, United States</p>
+<!-- markdownlint-enable MD033 -->
+
+![Continuous charcoal granite foundation with an inset gold trim](assets/evident-stone-footer.svg)
+
+<!-- EVIDENT-MARKETING:END -->
 
 ## One company, a connected platform
 
@@ -108,16 +134,3 @@ timing is not guaranteed.
 Public materials provide no legal representation, forensic certification, court-acceptance
 guarantee, government authority, or assurance of professional licensure. Services and
 responsibilities arise from the applicable agreement and verified qualifications.
-
----
-
-<!-- markdownlint-disable MD033 -->
-<p align="center">
-  <img src="assets/evident-corporate-seal.webp"
-       alt="Evident Technologies LLC corporate seal" width="144" />
-</p>
-
-<p align="center">Evident Technologies LLC · New Jersey, United States</p>
-<!-- markdownlint-enable MD033 -->
-
-![Continuous charcoal granite foundation with an inset gold trim](assets/evident-stone-footer.svg)
