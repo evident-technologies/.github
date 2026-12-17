@@ -418,6 +418,19 @@
       ],
       "acceptance_criteria": "Matches callable source; no private identifiers or unexecuted coverage claims; selected gates require real evidence.",
       "final_disposition": "SOURCE_IMPLEMENTED; consuming products require their own execution receipts; no production release."
+    },
+    {
+      "path": "docs/COMMERCIAL-ASSET-GOVERNANCE.md",
+      "purpose": "Commercial repository, asset, profitability and review governance",
+      "intake_classification": "NEW",
+      "identified_issue": "Repository purpose, commercial class, maintenance, assets and profitability need a bounded evidence model without treating prototypes as available products.",
+      "proposed_treatment": "Document stable repository identity, multi-class business purpose, unknown financial state, rights-gated asset manifests and weekly/monthly reviews.",
+      "source_authority": [
+        "S1",
+        "S4"
+      ],
+      "acceptance_criteria": "Private financial and client records stay outside public artifacts; every commercial or availability claim requires source evidence and approval.",
+      "final_disposition": "SOURCE_IMPLEMENTED; private records and automation activation remain separately authorized."
     }
   ]
 }

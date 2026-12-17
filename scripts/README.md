@@ -15,6 +15,23 @@ The runner validator checks the pinned local implementation contract. It does no
 admission or GitHub group settings. The public-source verifier checks documentation, assets,
 manifests, contrast, and protected-file preservation. See [VERIFY.md](../VERIFY.md).
 
+## Commercial governance records
+
+The commercial governance helpers validate private repository registers and
+marketing asset manifests before review. They do not discover repositories,
+access provider credentials, estimate revenue, publish assets, or mutate a
+repository.
+
+```bash
+python3 scripts/test-commercial-governance.py
+python3 scripts/validate-commercial-governance.py repository-register path/to/private-register.json
+python3 scripts/validate-commercial-governance.py asset-manifest path/to/private-manifest.json
+```
+
+Keep actual repository economics, client-rights evidence and profitability
+registers in the approved private Ops control repository. See
+[Commercial asset and profitability governance](../docs/COMMERCIAL-ASSET-GOVERNANCE.md).
+
 ## Legacy ship helper
 
 `scripts/ship.sh` is retained for compatibility. Use its explicit read/check subcommands only within

@@ -1,0 +1,35 @@
+name: Validate commercial governance records
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - "governance/commercial-governance.json"
+      - "schemas/commercial-repository-record.schema.json"
+      - "schemas/marketing-asset-manifest.schema.json"
+      - "scripts/validate-commercial-governance.py"
+      - "scripts/test-commercial-governance.py"
+      - "docs/COMMERCIAL-ASSET-GOVERNANCE.md"
+      - ".github/workflows/commercial-governance-validate.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: commercial-governance-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          persist-credentials: false
+      - name: Validate commercial governance implementation
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m py_compile scripts/validate-commercial-governance.py scripts/test-commercial-governance.py
+          python3 scripts/test-commercial-governance.py -v

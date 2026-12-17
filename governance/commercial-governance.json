@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "authority": {
+    "repository": "Evident-Technologies/.github",
+    "role": "public governance template and validation implementation",
+    "grants_execution": false,
+    "private_register_owner": "Evident-Technologies/evident-ops"
+  },
+  "principles": [
+    "Profitability remains unknown until supported by source evidence.",
+    "A repository can contribute across multiple commercial classes.",
+    "Research, prototypes and internal tools are not marketed as available products without qualification.",
+    "Private client work is not published without documented authorization.",
+    "Generated imagery and fictional businesses are not evidence of completed client engagements.",
+    "Public marketing assets require rights and approval status in a manifest."
+  ],
+  "repository_classes": [
+    "direct-revenue",
+    "recurring-revenue",
+    "customer-acquisition",
+    "commercial-delivery-infrastructure",
+    "operational-cost-reduction",
+    "reusable-intellectual-property",
+    "research-and-development",
+    "public-interest-or-independent-creative",
+    "maintenance-only",
+    "archival-candidate"
+  ],
+  "maturity_classes": [
+    "idea",
+    "prototype",
+    "development",
+    "qualification",
+    "commercially-available",
+    "maintenance",
+    "archived",
+    "unknown"
+  ],
+  "asset_statuses": [
+    "source-only",
+    "captured",
+    "reviewed",
+    "approved",
+    "published",
+    "blocked",
+    "retired"
+  ],
+  "rights_statuses": [
+    "verified-owned",
+    "verified-licensed",
+    "client-authorized",
+    "synthetic-owned",
+    "review-required",
+    "do-not-publish",
+    "unknown"
+  ],
+  "review": {
+    "weekly": {
+      "cadence": "weekly",
+      "checks": [
+        "newly-qualified demonstrations",
+        "missing or outdated marketing assets",
+        "broken public links",
+        "reusable improvements",
+        "commercial opportunities",
+        "rights and publication blockers"
+      ]
+    },
+    "monthly": {
+      "cadence": "monthly",
+      "checks": [
+        "actual revenue",
+        "direct costs",
+        "labor hours",
+        "maintenance obligations",
+        "contribution"
+      ]
+    }
+  }
+}
