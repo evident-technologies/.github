@@ -67,7 +67,7 @@ def validate_repository_register(path: Path) -> dict[str, Any]:
         classes = row.get("classes")
         require(isinstance(classes, list) and classes and len(classes) == len(set(classes)) and set(classes) <= allowed_classes, f"{label} has invalid commercial classes")
         require(row.get("maturity") in allowed_maturity, f"{label} has invalid maturity")
-        for key in ("business_purpose", "maintenance_obligation", "next_objective"):
+        for key in ("business_purpose", "responsible_owner", "maintenance_obligation", "next_objective"):
             require(isinstance(row.get(key), str) and row[key].strip(), f"{label} is missing {key}")
         evidence = row.get("classification_evidence")
         require(isinstance(evidence, list) and evidence and all(isinstance(item, str) and item.strip() for item in evidence), f"{label} lacks classification evidence")

@@ -27,6 +27,7 @@ def repository():
             "default_branch": "main",
             "default_branch_sha": "a" * 40,
             "business_purpose": "Synthetic client-site delivery fixture.",
+            "responsible_owner": "Fixture owner",
             "classes": ["commercial-delivery-infrastructure"],
             "maturity": "prototype",
             "maintenance_obligation": "Owner review required before production use.",
