@@ -36,6 +36,11 @@ def common(source: dict, surface: str) -> str:
     inquiry = source["inquiry"]
     services = source["services"]
     portfolio = source["portfolio"]
+    gallery_path = {
+        "root": portfolio["asset_gallery"]["path"],
+        "profile": "../" + portfolio["asset_gallery"]["path"],
+        "services": "assets/portfolio/forge/forge-responsive-contact-sheet.webp",
+    }[surface]
     if surface == "profile":
         lead = f"""# <img src="assets/evident-titanium-heading.webp" width="1200" alt="{company['name']}. {company['tagline']} {company['principles']}" />
 
@@ -68,6 +73,8 @@ def common(source: dict, surface: str) -> str:
         lead += f"""
 
 {source['development_note']}
+
+![Forge capture gallery]({gallery_path})
 
 ## Contact
 
@@ -118,6 +125,8 @@ Ownership, access, licensing, hosting, support, and acceptance criteria are docu
 | --- | --- |
 """ + "\n".join(f"| [{item['label']}]({item['url']}) | {item['classification']}. {item['rights']} |" for item in portfolio["captures"]) + f"""
 
+![Forge capture gallery]({gallery_path})
+
 ## Start with a conversation
 
 Tell us what your business does, what is not working today, and what you want to improve.
@@ -150,7 +159,7 @@ The organization profile is the flagship public showroom. [Services](Services/RE
 
 ## Portfolio and status
 
-Explore [Evident Forge]({portfolio['forge']['url']}) and [website examples]({portfolio['captures'][0]['url']}). Public demonstrations are not client authorization, production availability, certification, or a service commitment.
+Explore [Evident Forge]({portfolio['forge']['url']}) and [website examples]({portfolio['captures'][0]['url']}). Public demonstrations are not client authorization, production availability, certification, or a service commitment. The [capture gallery]({portfolio['asset_gallery']['path']}) contains first-party synthetic visual derivatives.
 
 {source['development_note']}
 

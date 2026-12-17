@@ -37,6 +37,8 @@ The company's design and development practice for scoped website work and demons
 
 Evident Platform, EDL, Evident ICU / CivicOS, Evident OS, Evident Runtime, and Evident Operations remain development or direction areas unless an approved release or service agreement says otherwise.
 
+![Forge capture gallery](../Services/assets/portfolio/forge/forge-responsive-contact-sheet.webp)
+
 ## Contact
 
 [Discuss your project](https://evidtech.com/contact/) · [operations@evidtech.com](mailto:operations@evidtech.com)

@@ -71,8 +71,13 @@
         "url": "https://evidtech.com/forge/client-previews/studies/studio/",
         "classification": "synthetic design study",
         "rights": "First-party design study; no client identity or client record is published."
-      }
-    ]
+        }
+    ],
+    "asset_gallery": {
+        "label": "Forge capture gallery",
+        "path": "Services/assets/portfolio/forge/forge-responsive-contact-sheet.webp",
+        "description": "Source-bound desktop, phone, task-state, and responsive study captures prepared from fictional demonstrations."
+    }
   },
   "delivery": [
     "Discover needs and constraints.",

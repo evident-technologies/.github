@@ -25,7 +25,7 @@ Services are provided under a separate agreement. Availability, qualifications, 
 
 ## Portfolio and status
 
-Explore [Evident Forge](https://evidtech.com/forge/) and [website examples](https://evidtech.com/forge/client-previews/). Public demonstrations are not client authorization, production availability, certification, or a service commitment.
+Explore [Evident Forge](https://evidtech.com/forge/) and [website examples](https://evidtech.com/forge/client-previews/). Public demonstrations are not client authorization, production availability, certification, or a service commitment. The [capture gallery](Services/assets/portfolio/forge/forge-responsive-contact-sheet.webp) contains first-party synthetic visual derivatives.
 
 Evident Platform, EDL, Evident ICU / CivicOS, Evident OS, Evident Runtime, and Evident Operations remain development or direction areas unless an approved release or service agreement says otherwise.
 

@@ -42,6 +42,8 @@ Ownership, access, licensing, hosting, support, and acceptance criteria are docu
 | [Responsive application workbench](https://evidtech.com/forge/client-previews/workbench/) | synthetic demonstration. First-party company demonstration; fictional data only. |
 | [Client Studio](https://evidtech.com/forge/client-previews/studies/studio/) | synthetic design study. First-party design study; no client identity or client record is published. |
 
+![Forge capture gallery](assets/portfolio/forge/forge-responsive-contact-sheet.webp)
+
 ## Start with a conversation
 
 Tell us what your business does, what is not working today, and what you want to improve.

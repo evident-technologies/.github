@@ -1,38 +1,8 @@
 {
   "schema": "evident.marketing-assets/1",
   "source_repository": "Evident-Technologies/.github",
-  "source_revision": "dec8e521f01b184efabe76585274549b499aa9cd",
+  "source_revision": "7f89506b54179eed841576c889886f53843ddc6c",
   "assets": [
-    {
-      "path": "profile/assets/evident-corporate-seal.webp",
-      "role": "corporate seal",
-      "classification": "approved presentation asset",
-      "sha256": "c7e73f18a13e5e2703bb4455817ec4d848611b968d498514abab5a596612bb23"
-    },
-    {
-      "path": "brand/corporate/corporate-shield.webp",
-      "role": "corporate shield",
-      "classification": "approved presentation asset",
-      "sha256": "f5478c42f75098cd7bb424ef58d639123151d56aca9a66a16d5f54d8c4f9bcdd"
-    },
-    {
-      "path": "profile/assets/evident-titanium-heading.webp",
-      "role": "titanium heading",
-      "classification": "approved presentation asset",
-      "sha256": "0ddceed0627b2c9f8b0d6c1a9b833e3e45279f01d1414a651604a7bda85c94db"
-    },
-    {
-      "path": "profile/assets/evident-wordmark.svg",
-      "role": "wordmark",
-      "classification": "existing corporate brand definition",
-      "sha256": "a0cc3a0623ea612ae0839c89a644b09e634f66be015c8f64a3f599935c1ea514"
-    },
-    {
-      "path": "profile/assets/evident-stone-footer.svg",
-      "role": "granite footer",
-      "classification": "approved presentation asset",
-      "sha256": "80d0ee77ccfcdf81727ce9b07d0a4525dfdbd93f6ed6747e2c14da39ab5b5dd4"
-    },
     {
       "path": "Evident-Technologies/evidtech.com:forge/client-previews/studies/previews/studio-desktop.webp",
       "role": "Client Studio responsive capture",
@@ -46,12 +16,286 @@
       "classification": "synthetic demonstration",
       "source_revision": "5950d97865b970f3c1d432f0dcc018899b39c9bd",
       "rights": "First-party company asset; fictional or synthetic demonstration."
+    },
+    {
+      "path": "Services/assets/portfolio/forge/civic-phone.webp",
+      "role": "public-safe synthetic Forge capture",
+      "classification": "synthetic demonstration derivative",
+      "source_repository": "Evident-Technologies/evidtech.com",
+      "source_revision": "95967f11c5c8c0dd48750ebd3b6040107ebfc286",
+      "source_path": "forge/client-previews/workbench/assets/previews/civic-phone.webp",
+      "sha256": "d81171f26809a0f4d4a2791a21ed47efdb46792e85c9c5da42d4212dd6fb8072",
+      "rights": "First-party fictional interface capture; no client identity, record, endorsement, or result is represented.",
+      "approval_status": "reviewable public candidate; publication remains subject to repository review"
+    },
+    {
+      "path": "Services/assets/portfolio/forge/civic-task.webp",
+      "role": "public-safe synthetic Forge capture",
+      "classification": "synthetic demonstration derivative",
+      "source_repository": "Evident-Technologies/evidtech.com",
+      "source_revision": "95967f11c5c8c0dd48750ebd3b6040107ebfc286",
+      "source_path": "forge/client-previews/workbench/assets/previews/civic-task.webp",
+      "sha256": "55d87f99e8a2b81ebf20cac7299192f667c72dc77c81a314e8139f24d065a9a1",
+      "rights": "First-party fictional interface capture; no client identity, record, endorsement, or result is represented.",
+      "approval_status": "reviewable public candidate; publication remains subject to repository review"
+    },
+    {
+      "path": "Services/assets/portfolio/forge/civic.webp",
+      "role": "public-safe synthetic Forge capture",
+      "classification": "synthetic demonstration derivative",
+      "source_repository": "Evident-Technologies/evidtech.com",
+      "source_revision": "95967f11c5c8c0dd48750ebd3b6040107ebfc286",
+      "source_path": "forge/client-previews/workbench/assets/previews/civic.webp",
+      "sha256": "db9289d1052850a1dca6d24ab74a79d7f18f8f61407f428b83041993f789ed1d",
+      "rights": "First-party fictional interface capture; no client identity, record, endorsement, or result is represented.",
+      "approval_status": "reviewable public candidate; publication remains subject to repository review"
+    },
+    {
+      "path": "Services/assets/portfolio/forge/craft-desktop.webp",
+      "role": "public-safe synthetic Forge capture",
+      "classification": "synthetic demonstration derivative",
+      "source_repository": "Evident-Technologies/evidtech.com",
+      "source_revision": "95967f11c5c8c0dd48750ebd3b6040107ebfc286",
+      "source_path": "forge/client-previews/studies/previews/craft-desktop.webp",
+      "sha256": "b7d7811ab800e4e0cde3a62d93fca829852254d596341fe5fd4355aec82ece43",
+      "rights": "First-party fictional interface capture; no client identity, record, endorsement, or result is represented.",
+      "approval_status": "reviewable public candidate; publication remains subject to repository review"
+    },
+    {
+      "path": "Services/assets/portfolio/forge/craft-phone.webp",
+      "role": "public-safe synthetic Forge capture",
+      "classification": "synthetic demonstration derivative",
+      "source_repository": "Evident-Technologies/evidtech.com",
+      "source_revision": "95967f11c5c8c0dd48750ebd3b6040107ebfc286",
+      "source_path": "forge/client-previews/studies/previews/craft-phone.webp",
+      "sha256": "ff2014da3f2a4a7aa68a40107421d554d68a53286063c6978fde9fe206c1214b",
+      "rights": "First-party fictional interface capture; no client identity, record, endorsement, or result is represented.",
+      "approval_status": "reviewable public candidate; publication remains subject to repository review"
+    },
+    {
+      "path": "Services/assets/portfolio/forge/forge-responsive-contact-sheet.webp",
+      "role": "portfolio contact sheet",
+      "classification": "derived synthetic demonstration asset",
+      "source_repository": "Evident-Technologies/evidtech.com",
+      "source_revision": "95967f11c5c8c0dd48750ebd3b6040107ebfc286",
+      "source_path": "Services/assets/portfolio/forge/*.webp",
+      "sha256": "ed7050c251e9856cdd447b235d764710429366994917c3b7b1bd42a8c7532dc9",
+      "rights": "Derived only from listed first-party fictional captures.",
+      "approval_status": "reviewable public candidate; publication remains subject to repository review"
+    },
+    {
+      "path": "Services/assets/portfolio/forge/forge-workbench-contact-sheet.webp",
+      "role": "portfolio contact sheet",
+      "classification": "derived synthetic demonstration asset",
+      "source_repository": "Evident-Technologies/evidtech.com",
+      "source_revision": "95967f11c5c8c0dd48750ebd3b6040107ebfc286",
+      "source_path": "Services/assets/portfolio/forge/*.webp",
+      "sha256": "724856befa92d255ebf40290144e94a9a949807fa8828c056a81a099e9f5460d",
+      "rights": "Derived only from listed first-party fictional captures.",
+      "approval_status": "reviewable public candidate; publication remains subject to repository review"
+    },
+    {
+      "path": "Services/assets/portfolio/forge/market-desktop.webp",
+      "role": "public-safe synthetic Forge capture",
+      "classification": "synthetic demonstration derivative",
+      "source_repository": "Evident-Technologies/evidtech.com",
+      "source_revision": "95967f11c5c8c0dd48750ebd3b6040107ebfc286",
+      "source_path": "forge/client-previews/studies/previews/market-desktop.webp",
+      "sha256": "b8df73d04ca0a14ef62b77667db1fa4ff8f962af61eaca3e36d09c4b4748290c",
+      "rights": "First-party fictional interface capture; no client identity, record, endorsement, or result is represented.",
+      "approval_status": "reviewable public candidate; publication remains subject to repository review"
+    },
+    {
+      "path": "Services/assets/portfolio/forge/market-phone.webp",
+      "role": "public-safe synthetic Forge capture",
+      "classification": "synthetic demonstration derivative",
+      "source_repository": "Evident-Technologies/evidtech.com",
+      "source_revision": "95967f11c5c8c0dd48750ebd3b6040107ebfc286",
+      "source_path": "forge/client-previews/studies/previews/market-phone.webp",
+      "sha256": "1684a0aa4c3f211943031bffcd451068e417790711e51ecbfc9f89097d5259a5",
+      "rights": "First-party fictional interface capture; no client identity, record, endorsement, or result is represented.",
+      "approval_status": "reviewable public candidate; publication remains subject to repository review"
+    },
+    {
+      "path": "Services/assets/portfolio/forge/market-task.webp",
+      "role": "public-safe synthetic Forge capture",
+      "classification": "synthetic demonstration derivative",
+      "source_repository": "Evident-Technologies/evidtech.com",
+      "source_revision": "95967f11c5c8c0dd48750ebd3b6040107ebfc286",
+      "source_path": "forge/client-previews/workbench/assets/previews/market-task.webp",
+      "sha256": "f8330daa7ec64855005e6ea966295dedfee8a5cc914ca245e3e7499fe008e813",
+      "rights": "First-party fictional interface capture; no client identity, record, endorsement, or result is represented.",
+      "approval_status": "reviewable public candidate; publication remains subject to repository review"
+    },
+    {
+      "path": "Services/assets/portfolio/forge/market.webp",
+      "role": "public-safe synthetic Forge capture",
+      "classification": "synthetic demonstration derivative",
+      "source_repository": "Evident-Technologies/evidtech.com",
+      "source_revision": "95967f11c5c8c0dd48750ebd3b6040107ebfc286",
+      "source_path": "forge/client-previews/workbench/assets/previews/market.webp",
+      "sha256": "8f664aa7f452ddcfcd09b3bdbb71b0df2f76cf86ec5d43c3272bcda1efa3f883",
+      "rights": "First-party fictional interface capture; no client identity, record, endorsement, or result is represented.",
+      "approval_status": "reviewable public candidate; publication remains subject to repository review"
+    },
+    {
+      "path": "Services/assets/portfolio/forge/studio-desktop.webp",
+      "role": "public-safe synthetic Forge capture",
+      "classification": "synthetic demonstration derivative",
+      "source_repository": "Evident-Technologies/evidtech.com",
+      "source_revision": "95967f11c5c8c0dd48750ebd3b6040107ebfc286",
+      "source_path": "forge/client-previews/studies/previews/studio-desktop.webp",
+      "sha256": "0681d1ce2a90022cad701513167a67541d53d5f6dcd45acf5d9e4e8dfa73f6a9",
+      "rights": "First-party fictional interface capture; no client identity, record, endorsement, or result is represented.",
+      "approval_status": "reviewable public candidate; publication remains subject to repository review"
+    },
+    {
+      "path": "Services/assets/portfolio/forge/studio-phone.webp",
+      "role": "public-safe synthetic Forge capture",
+      "classification": "synthetic demonstration derivative",
+      "source_repository": "Evident-Technologies/evidtech.com",
+      "source_revision": "95967f11c5c8c0dd48750ebd3b6040107ebfc286",
+      "source_path": "forge/client-previews/studies/previews/studio-phone.webp",
+      "sha256": "49e4ce96c6279dc3c3a8b63bad98bb41ef76fc1b4dc6d7637beb257785d44bb4",
+      "rights": "First-party fictional interface capture; no client identity, record, endorsement, or result is represented.",
+      "approval_status": "reviewable public candidate; publication remains subject to repository review"
+    },
+    {
+      "path": "Services/assets/portfolio/forge/studio-task.webp",
+      "role": "public-safe synthetic Forge capture",
+      "classification": "synthetic demonstration derivative",
+      "source_repository": "Evident-Technologies/evidtech.com",
+      "source_revision": "95967f11c5c8c0dd48750ebd3b6040107ebfc286",
+      "source_path": "forge/client-previews/workbench/assets/previews/studio-task.webp",
+      "sha256": "cf048b774e46604049980f9f9eea043a88e0e0b10cb5f555d4bec527c6634d5b",
+      "rights": "First-party fictional interface capture; no client identity, record, endorsement, or result is represented.",
+      "approval_status": "reviewable public candidate; publication remains subject to repository review"
+    },
+    {
+      "path": "Services/assets/portfolio/forge/studio-tablet.webp",
+      "role": "public-safe synthetic Forge tablet capture",
+      "classification": "synthetic demonstration derivative",
+      "source_repository": "Evident-Technologies/evidtech.com",
+      "source_revision": "95967f11c5c8c0dd48750ebd3b6040107ebfc286",
+      "source_path": "forge/client-previews/workbench/demos/studio/",
+      "sha256": "219120ae3ff46933e1816f8524373c155e934329767eea5dbc5e1b25b5a4c0b6",
+      "capture_browser": "Google Chrome 159.0.8154.58",
+      "capture_viewport": [1024, 1366],
+      "rights": "First-party fictional interface capture; no client identity, record, endorsement, or result is represented.",
+      "approval_status": "reviewable public candidate; publication remains subject to repository review"
+    },
+    {
+      "path": "Services/assets/portfolio/forge/forge-studio-device-composition.webp",
+      "role": "branded responsive device composition",
+      "classification": "derived synthetic demonstration asset",
+      "source_repository": "Evident-Technologies/evidtech.com",
+      "source_revision": "95967f11c5c8c0dd48750ebd3b6040107ebfc286",
+      "source_path": "Services/assets/portfolio/forge/studio.webp, studio-tablet.webp, studio-phone.webp",
+      "sha256": "09f3a7d10c09bd045d05397a7cfbfff7ef740033a10a7fb2b71c4dadf7a513d5",
+      "rights": "Derived only from first-party fictional captures; labeled as synthetic.",
+      "approval_status": "reviewable public candidate; publication remains subject to repository review"
+    },
+    {
+      "path": "Services/assets/portfolio/forge/studio.webp",
+      "role": "public-safe synthetic Forge capture",
+      "classification": "synthetic demonstration derivative",
+      "source_repository": "Evident-Technologies/evidtech.com",
+      "source_revision": "95967f11c5c8c0dd48750ebd3b6040107ebfc286",
+      "source_path": "forge/client-previews/workbench/assets/previews/studio.webp",
+      "sha256": "f8a123dc8db2f89a290d5bd08e176825651343b4c290532e691b58d116f56f26",
+      "rights": "First-party fictional interface capture; no client identity, record, endorsement, or result is represented.",
+      "approval_status": "reviewable public candidate; publication remains subject to repository review"
+    },
+    {
+      "path": "Services/assets/portfolio/forge/table-desktop.webp",
+      "role": "public-safe synthetic Forge capture",
+      "classification": "synthetic demonstration derivative",
+      "source_repository": "Evident-Technologies/evidtech.com",
+      "source_revision": "95967f11c5c8c0dd48750ebd3b6040107ebfc286",
+      "source_path": "forge/client-previews/studies/previews/table-desktop.webp",
+      "sha256": "3ecce34dc5c5d4420171d5635fc298d8d7608af992c98e4a8ea9c23a6d6cc89f",
+      "rights": "First-party fictional interface capture; no client identity, record, endorsement, or result is represented.",
+      "approval_status": "reviewable public candidate; publication remains subject to repository review"
+    },
+    {
+      "path": "Services/assets/portfolio/forge/table-phone.webp",
+      "role": "public-safe synthetic Forge capture",
+      "classification": "synthetic demonstration derivative",
+      "source_repository": "Evident-Technologies/evidtech.com",
+      "source_revision": "95967f11c5c8c0dd48750ebd3b6040107ebfc286",
+      "source_path": "forge/client-previews/studies/previews/table-phone.webp",
+      "sha256": "a3f45b0b4b9cf584461b81a03ffe8a871f550aa4395f9e4f7d489f9b4326c7f8",
+      "rights": "First-party fictional interface capture; no client identity, record, endorsement, or result is represented.",
+      "approval_status": "reviewable public candidate; publication remains subject to repository review"
+    },
+    {
+      "path": "Services/assets/portfolio/forge/trade-phone.webp",
+      "role": "public-safe synthetic Forge capture",
+      "classification": "synthetic demonstration derivative",
+      "source_repository": "Evident-Technologies/evidtech.com",
+      "source_revision": "95967f11c5c8c0dd48750ebd3b6040107ebfc286",
+      "source_path": "forge/client-previews/workbench/assets/previews/trade-phone.webp",
+      "sha256": "8a80053543449819f6601321f2a6d9d92368237c1b2858ba6683be50bad57144",
+      "rights": "First-party fictional interface capture; no client identity, record, endorsement, or result is represented.",
+      "approval_status": "reviewable public candidate; publication remains subject to repository review"
+    },
+    {
+      "path": "Services/assets/portfolio/forge/trade-task.webp",
+      "role": "public-safe synthetic Forge capture",
+      "classification": "synthetic demonstration derivative",
+      "source_repository": "Evident-Technologies/evidtech.com",
+      "source_revision": "95967f11c5c8c0dd48750ebd3b6040107ebfc286",
+      "source_path": "forge/client-previews/workbench/assets/previews/trade-task.webp",
+      "sha256": "4e425994a9cf7c817733b6c7352fd3dbdfc7fea981a2f1b0e0dd0fab4c8f8c8e",
+      "rights": "First-party fictional interface capture; no client identity, record, endorsement, or result is represented.",
+      "approval_status": "reviewable public candidate; publication remains subject to repository review"
+    },
+    {
+      "path": "Services/assets/portfolio/forge/trade.webp",
+      "role": "public-safe synthetic Forge capture",
+      "classification": "synthetic demonstration derivative",
+      "source_repository": "Evident-Technologies/evidtech.com",
+      "source_revision": "95967f11c5c8c0dd48750ebd3b6040107ebfc286",
+      "source_path": "forge/client-previews/workbench/assets/previews/trade.webp",
+      "sha256": "f680bd60221518cdfd0cfa36d670fa2092105c0440ae6c52058fe71d79c9e864",
+      "rights": "First-party fictional interface capture; no client identity, record, endorsement, or result is represented.",
+      "approval_status": "reviewable public candidate; publication remains subject to repository review"
+    },
+    {
+      "path": "brand/corporate/corporate-shield.webp",
+      "role": "corporate shield",
+      "classification": "approved presentation asset",
+      "sha256": "f5478c42f75098cd7bb424ef58d639123151d56aca9a66a16d5f54d8c4f9bcdd"
+    },
+    {
+      "path": "profile/assets/evident-corporate-seal.webp",
+      "role": "corporate seal",
+      "classification": "approved presentation asset",
+      "sha256": "c7e73f18a13e5e2703bb4455817ec4d848611b968d498514abab5a596612bb23"
+    },
+    {
+      "path": "profile/assets/evident-stone-footer.svg",
+      "role": "granite footer",
+      "classification": "approved presentation asset",
+      "sha256": "80d0ee77ccfcdf81727ce9b07d0a4525dfdbd93f6ed6747e2c14da39ab5b5dd4"
+    },
+    {
+      "path": "profile/assets/evident-titanium-heading.webp",
+      "role": "titanium heading",
+      "classification": "approved presentation asset",
+      "sha256": "0ddceed0627b2c9f8b0d6c1a9b833e3e45279f01d1414a651604a7bda85c94db"
+    },
+    {
+      "path": "profile/assets/evident-wordmark.svg",
+      "role": "wordmark",
+      "classification": "existing corporate brand definition",
+      "sha256": "a0cc3a0623ea612ae0839c89a644b09e634f66be015c8f64a3f599935c1ea514"
     }
   ],
   "provenance": {
-    "prepared_utc": "2026-12-17T20:30:00Z",
+    "prepared_utc": "2026-12-17T20:45:00Z",
     "authorship": "Evident Technologies LLC source repository",
     "rights": "Company-authored or source-attributed assets; no ownership, trademark, or certification claim is created by this manifest.",
-    "approval_status": "public-safe synchronization candidate; publication remains subject to repository review"
+    "approval_status": "reviewable public candidate; no merge, publication, or deployment authorized"
   }
 }
