@@ -1,123 +1,585 @@
-# <img src="assets/evident-titanium-heading.webp" width="1200" alt="Evident Technologies LLC. Clear systems. Accountable technology. Human dignity. Disciplined engineering. Verifiable work." />
 
-Building accountable software, developer tools, and infrastructure for evidence and business
-operations. Traceable, accessible, human-controlled.
+<!-- EVIDENT TECHNOLOGIES LLC — FLAGSHIP ORGANIZATION PROFILE -->
 
-Evident Technologies LLC is a founder-led company based in New Jersey, United States. We develop
-software, websites, business systems, native applications, and connected computing tools. Specialized
-construction and trade work is considered under separate, scoped agreements.
+<p align="center">
+  <a href="https://evidtech.com/">
+    <img src="assets/evident-titanium-heading.webp"
+         width="1200"
+         alt="Evident Technologies LLC — Clear systems. Accountable technology." />
+  </a>
+</p>
 
-Our mission is to build useful systems that people can understand, own, maintain, and verify.
-Source preservation, clear ownership, careful handling of information, and accountable human
-decisions guide the work.
+<h1 align="center">Building Technology Worth Depending On.</h1>
 
-[Company website](https://evidtech.com/) · [FORGE](https://evidtech.com/forge/) ·
-[Founder](https://github.com/devontyler) · [Contact](#contact-and-private-reporting)
+<p align="center">
+  <strong>From craftsmanship to computing.</strong>
+</p>
 
-## Work and direction
+<p align="center">
+  Professional Services · Original Software · Digital Infrastructure
+  · Research & Development
+</p>
 
-| Area | Scope and availability |
-| --- | --- |
-| Digital engineering | Websites, interfaces, business workflows, integrations, and technical project work, with deliverables and support established by agreement. |
-| Native software and connected systems | Development and integration areas; supported devices and availability depend on the documented project status. |
-| Records and evidence tools | Development work on source preservation, chronology, provenance, transcription, and review; assess each capability at its identified revision. |
-| Contracting and trades | Separate scoped agreements, subject to confirmed qualifications, licenses or permits, insurance, jurisdiction, and capacity. |
-| Physical and hardware engineering | Prospective connected devices and physical systems; no operational hardware product, manufacturing facility, or licensed engineering practice is asserted. |
+<p align="center">
+  Independent American Technology Company<br />
+  New Jersey, United States
+</p>
 
-A concept, prototype, demonstration, or public repository does not establish production readiness.
-Product availability, compatibility, professional qualifications, acceptance criteria, rights, and
-maintenance commitments must be confirmed for the actual engagement.
-
-## One company, a connected platform
-
-**ONE COMPANY · ONE PLATFORM · ONE TRUST SPINE · MANY PRODUCTS**
-
-Shared accountability and authorization do not imply a single repository, runtime, or release
-status across every product.
-
-![Conceptual Evident Platform architecture, with a gold Trust Spine](assets/evident-platform-direction.svg)
-
-*Conceptual platform direction, not a deployed-system diagram or availability claim.*
-
-| Name | Responsibility | Maturity |
-| --- | --- | --- |
-| Evident Forge | Governed composition and project delivery | Scoped website work and demonstrations |
-| Evident Platform | Shared application capabilities and resource authorization | In development |
-| EDL | Definitions, source lineage, and language contracts | In development |
-| Evident ICU / CivicOS | Evidence and civic capabilities within the unified Platform | In development |
-| Evident OS | Fedora-derived native computing direction | Development direction |
-| Evident Runtime | Infrastructure and workload configuration | Desired state must be verified |
-| Evident Operations | Controlled execution, validation, releases, and recovery | Requires approved procedure and authorization |
-
-The Trust Spine connects identity, resource authorization, source records, review, human decisions,
-authorized action, and verification. Authentication alone does not authorize a resource. Supporting
-systems do not create separate institutional authorities.
-
-Read the [company and capability overview](../docs/COMPANY.md) and the
-[Platform overview](https://evidtech.com/platform/) for context.
-
-## How we work
-
-- Preserve originals and distinguish them from derivatives.
-- Separate source-supported facts, observations, interpretations, and uncertainties.
-- Record the version, method, tests, and limitations behind material claims.
-- Protect private records and use synthetic examples in public work.
-- Preserve attribution, third-party rights, and recoverable source history.
-- Keep consequential decisions accountable to authorized people.
-
-## Founder and related work
-
-[Devon Tyler Barber](https://github.com/devontyler) founded Evident Technologies LLC and
-[Tillerstead LLC](https://github.com/tillerstead), a separate New Jersey trade business.
-Evident provides technology support for Tillerstead's website. The founder's personal application
-roadmap is distinct from company products and their release decisions.
-
-[See the work](https://evidtech.com/forge/client-previews/) ·
-[Discuss a website project](https://evidtech.com/forge/business-website/)
-
-## Public repositories
-
-This organization hosts selected source, documentation, workflow mechanisms, and development
-projects. Read each repository's status, contribution policy, license, and security instructions
-before use. Public visibility does not grant access to connected systems or establish an unrestricted
-reuse license. Development projects are not announced as commercially available without a verified
-release decision.
-
-External code contributions remain closed unless separately authorized. Public, non-sensitive
-defect reports and proposals are welcome where repository forms are provided. An issue is not an
-engagement or delivery commitment.
-
-[Contributing](../CONTRIBUTING.md) · [Conduct](../CODE_OF_CONDUCT.md) ·
-[Verification](../VERIFY.md)
-
-## Contact and private reporting
-
-Start with the [company website](https://evidtech.com/) for project inquiries and an agreed scope.
-Use these published channels for direct contact and private reporting.
-
-| Purpose | Published channel |
-| --- | --- |
-| Business, contracting, and general inquiries | [operations@evidtech.com](mailto:operations@evidtech.com) |
-| Vulnerability reports | [security@evidtech.com](mailto:security@evidtech.com), following the [security policy](../SECURITY.md) |
-| Conduct and rights concerns | [legal@evidtech.com](mailto:legal@evidtech.com) |
-
-Do not post private records, case files, credentials, or vulnerability details to public GitHub
-channels. Arrange an appropriate transfer channel before sending sensitive material. Response
-timing is not guaranteed.
-
-Public materials provide no legal representation, forensic certification, court-acceptance
-guarantee, government authority, or assurance of professional licensure. Services and
-responsibilities arise from the applicable agreement and verified qualifications.
+<p align="center">
+  <a href="https://evidtech.com/">
+    <img src="https://img.shields.io/badge/COMPANY-Website-20262D?style=for-the-badge" alt="Corporate website" />
+  </a>
+  <a href="../Services/README.md">
+    <img src="https://img.shields.io/badge/SERVICES-Explore-B39A68?style=for-the-badge" alt="Professional services" />
+  </a>
+  <a href="https://evidtech.com/forge/client-previews/">
+    <img src="https://img.shields.io/badge/PORTFOLIO-View-20262D?style=for-the-badge" alt="Website demonstrations" />
+  </a>
+  <a href="https://evidtech.com/contact/">
+    <img src="https://img.shields.io/badge/START_A_PROJECT-Contact-B39A68?style=for-the-badge" alt="Discuss your project" />
+  </a>
+</p>
 
 ---
 
-<!-- markdownlint-disable MD033 -->
+## Technology Should Strengthen Your Independence.
+
+Evident Technologies LLC is an independent, founder-led technology
+company developing practical digital systems for businesses,
+organizations, professionals and individuals.
+
+We bring a craftsman's approach to software engineering:
+
+Understand the foundation. Respect the materials.
+Document the work. Verify the result.
+
+Our mission is to build useful technology that people can
+understand, own, maintain and build upon.
+
+We believe the value of technology is measured not simply by
+what it can do, but by how responsibly it serves the people
+who depend on it.
+
+---
+
+## Professional Services
+
+### Your business deserves technology that works as hard as you do.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Website Engineering</h3>
+      <p>Professional digital experiences designed around
+      your business and your customers.</p>
+      <ul>
+        <li>Custom business websites</li>
+        <li>Mobile-first design</li>
+        <li>Website modernization</li>
+        <li>Search visibility foundations</li>
+        <li>Customer inquiry experiences</li>
+        <li>Website maintenance</li>
+      </ul>
+      <a href="../Services/WEBSITES.md">Explore website services</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Custom Software</h3>
+      <p>Purpose-built applications that address
+      practical operational requirements.</p>
+      <ul>
+        <li>Web applications</li>
+        <li>Native software development</li>
+        <li>Interactive interfaces</li>
+        <li>Application integrations</li>
+        <li>Technical prototypes</li>
+        <li>Specialized business tools</li>
+      </ul>
+      <a href="../Services/BUSINESS-SYSTEMS.md">Explore software services</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Business Systems</h3>
+      <p>Connected workflows that help businesses
+      organize information and reduce repetitive work.</p>
+      <ul>
+        <li>Customer intake</li>
+        <li>Business dashboards</li>
+        <li>Document workflows</li>
+        <li>Project management integrations</li>
+        <li>Scheduling integrations</li>
+        <li>Workflow automation</li>
+      </ul>
+      <a href="../Services/BUSINESS-SYSTEMS.md">Explore business systems</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Digital Infrastructure</h3>
+      <p>Maintainable technical foundations with clear
+      ownership and documented responsibilities.</p>
+      <ul>
+        <li>Hosting configuration</li>
+        <li>Domain and DNS management</li>
+        <li>Deployment engineering</li>
+        <li>Source control</li>
+        <li>Recovery planning</li>
+        <li>Technical maintenance</li>
+      </ul>
+      <a href="../Services/INFRASTRUCTURE.md">Explore infrastructure services</a>
+    </td>
+  </tr>
+</table>
+
 <p align="center">
-  <img src="assets/evident-corporate-seal.webp"
-       alt="Evident Technologies LLC corporate seal" width="144" />
+  <a href="../Services/README.md">
+    <strong>Explore the Complete Evident Services Catalog</strong>
+  </a>
 </p>
 
-<p align="center">Evident Technologies LLC · New Jersey, United States</p>
-<!-- markdownlint-enable MD033 -->
+Services are established through agreed project scopes,
+technical requirements, availability and acceptance criteria.
 
-![Continuous charcoal granite foundation with an inset gold trim](assets/evident-stone-footer.svg)
+---
+
+## Evident Forge
+
+### Designed with purpose. Built with discipline.
+
+Evident Forge is our website design and production practice,
+supported by proprietary engineering tools developed by
+Evident Technologies LLC.
+
+Our approach brings together original design, structured
+requirements, reusable engineering, responsive interfaces
+and documented delivery.
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <h3>Discover</h3>
+      Understand the business and its customers.
+    </td>
+    <td align="center" width="33%">
+      <h3>Design</h3>
+      Develop a distinct visual and functional direction.
+    </td>
+    <td align="center" width="33%">
+      <h3>Deliver</h3>
+      Build, verify and hand over the agreed solution.
+    </td>
+  </tr>
+</table>
+
+[Explore Evident Forge](https://evidtech.com/forge/)
+·
+[Discuss a website](https://evidtech.com/forge/business-website/)
+
+---
+
+## Selected Work & Demonstrations
+
+### See the direction before you commit.
+
+Our demonstration collection explores how digital experiences
+can be adapted to different businesses, industries and
+operational requirements.
+
+| Industry | Design and development focus |
+| --- | --- |
+| Construction & Trades | Service presentation, project portfolios and customer inquiries |
+| Home Services | Mobile-first customer journeys and service discovery |
+| Hospitality | Brand identity, menus and customer engagement |
+| Retail | Product presentation and customer experiences |
+| Professional Services | Credibility, service information and consultation |
+| Creative Businesses | Original visual identity and digital publishing |
+| Independent Software | Application interfaces and functional workflows |
+
+<p align="center">
+  <a href="https://evidtech.com/forge/client-previews/">
+    <img src="https://img.shields.io/badge/EXPLORE_THE_WORK-EVIDENT_FORGE-B39A68?style=for-the-badge" alt="Explore our website demonstrations" />
+  </a>
+</p>
+
+[Portfolio and demonstrations](../Services/PORTFOLIO.md)
+
+Demonstrations illustrate design and implementation approaches.
+They are not necessarily commissioned client projects.
+
+Client names, testimonials, screenshots and commercial results
+are published only when supported by appropriate evidence,
+rights and authorization.
+
+---
+
+## Evident Client Studio
+
+### Individual projects. Distinct identities. Shared craftsmanship.
+
+Our client-project development approach separates each
+business's requirements, visual identity, source materials
+and delivery responsibilities.
+
+The Studio direction emphasizes:
+
+- Brand-specific design rather than generic duplication.
+- Isolated project environments.
+- Reusable engineering without exposing proprietary systems.
+- Responsive demonstration builds.
+- Client review before authorized publication.
+- Documented ownership and handoff arrangements.
+
+Company-owned demonstrations and private client engagements
+remain distinct.
+
+---
+
+## Built for Real Businesses
+
+We work toward practical solutions for businesses that need
+technology to support their actual operations.
+
+Our commercial focus includes independent contractors,
+service professionals, entrepreneurs, retailers,
+creative businesses and growing local companies.
+
+A focused professional website may be the right starting
+point. A custom application or connected business system
+may become appropriate as requirements develop.
+
+We establish the need before proposing the solution.
+
+---
+
+## One Company. A Connected Platform.
+
+<p align="center">
+  <strong>
+    ONE COMPANY · ONE PLATFORM · ONE TRUST SPINE · MANY PRODUCTS
+  </strong>
+</p>
+
+<p align="center">
+  <img src="assets/evident-platform-direction.svg"
+       width="1000"
+       alt="Conceptual Evident Platform architecture connected through a shared Trust Spine." />
+</p>
+
+<p align="center">
+  <em>Conceptual platform direction — not a deployed-system diagram.</em>
+</p>
+
+Evident's long-term engineering direction brings software,
+information management, business operations and independent
+computing into a connected architectural framework.
+
+Shared accountability does not require every product to
+operate within the same repository, runtime or release cycle.
+
+### Technology portfolio
+
+| Initiative | Purpose | Status |
+| --- | --- | --- |
+| **Evident Forge** | Structured website composition and delivery | Scoped services and demonstrations |
+| **Evident Platform** | Shared application capabilities and authorization | In development |
+| **Evident EDL** | Structured definitions, source lineage and language contracts | In development |
+| **Evident ICU** | Evidence organization, provenance and review | In development |
+| **CivicOS** | Civic information and records-oriented capabilities | In development |
+| **Evident Chronicle** | Chronology and information integrity | Development component |
+| **Evident OS** | Independent native computing direction | Development direction |
+| **Evident Runtime** | Infrastructure and workload configuration | Internal engineering |
+| **Evident Operations** | Controlled execution, validation and recovery | Internal engineering |
+
+[Explore the Evident Platform](https://evidtech.com/platform/)
+·
+[Company and capability overview](../docs/COMPANY.md)
+
+---
+
+## The Evident Trust Spine
+
+### Accountable technology begins with accountable decisions.
+
+The Trust Spine is our architectural direction for connecting
+identity, authorization, source records, human review,
+authorized action and verification.
+
+<table>
+  <tr>
+    <td align="center">Identity</td>
+    <td align="center">Authorization</td>
+    <td align="center">Source</td>
+    <td align="center">Review</td>
+  </tr>
+  <tr>
+    <td align="center">Decision</td>
+    <td align="center">Action</td>
+    <td align="center">Verification</td>
+    <td align="center">Recovery</td>
+  </tr>
+</table>
+
+Authentication alone does not establish authorization.
+
+A recorded event does not automatically establish truth.
+
+A generated artifact does not automatically establish
+ownership, authenticity or approval.
+
+Our engineering approach preserves these distinctions.
+
+---
+
+## Research & Development
+
+### Building beyond today's requirements.
+
+Alongside commercial services, Evident explores original
+technology and interdisciplinary engineering concepts.
+
+Research directions include:
+
+| Research area | Direction |
+| --- | --- |
+| Computing | Local-first software and independent computing |
+| Information systems | Provenance, chronology and source integrity |
+| Language engineering | Structured definitions and reproducible compilation |
+| Business technology | Practical workflow and operational systems |
+| Physical systems | Connected devices and fabrication research |
+| Environmental systems | Resource stewardship and resilient infrastructure |
+| Creative technology | Digital publishing and multimedia tools |
+
+Research, experiments and prototypes remain distinct from
+qualified production systems.
+
+No operational manufacturing facility, licensed engineering
+practice or commercially available hardware product is
+asserted by these research directions.
+
+[Explore innovation](../Services/INNOVATION.md)
+
+---
+
+## Our Engineering Method
+
+| Stage | Commitment |
+| --- | --- |
+| Discover | Understand the actual problem. |
+| Define | Establish requirements, scope and responsibilities. |
+| Design | Develop a reviewable solution. |
+| Build | Implement the agreed requirements. |
+| Verify | Evaluate functionality and acceptance criteria. |
+| Deliver | Document the result and agreed handoff. |
+| Maintain | Establish appropriate ongoing responsibilities. |
+
+### Engineering principles
+
+- Preserve original sources and distinguish derivatives.
+- Separate facts, observations, interpretations and uncertainty.
+- Record revisions, methods, tests and limitations.
+- Protect private information and client boundaries.
+- Preserve attribution and third-party rights.
+- Favor maintainable and recoverable systems.
+- Keep consequential decisions accountable to authorized people.
+
+We believe disciplined engineering should be visible in
+the quality of the finished work.
+
+---
+
+## Ownership & Independence
+
+Technology should serve its owner rather than create
+unnecessary dependence.
+
+Our delivery philosophy emphasizes:
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Understand</h3>
+      Clear requirements, documentation and
+      responsibilities.
+    </td>
+    <td width="50%" valign="top">
+      <h3>Own</h3>
+      Defined source rights, access arrangements
+      and licensing boundaries.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Maintain</h3>
+      Recoverable systems and documented
+      maintenance expectations.
+    </td>
+    <td width="50%" valign="top">
+      <h3>Grow</h3>
+      Practical foundations that can evolve
+      with changing business requirements.
+    </td>
+  </tr>
+</table>
+
+Specific ownership, licensing, hosting and support obligations
+are established through the applicable project agreement.
+
+---
+
+## Founder
+
+<table>
+  <tr>
+    <td width="130" valign="middle">
+      <a href="https://github.com/devontyler">
+        <img src="https://github.com/devontyler.png"
+             width="120"
+             alt="Devon Tyler Barber, founder of Evident Technologies LLC" />
+      </a>
+    </td>
+    <td valign="middle">
+      <h3>Devon Tyler Barber</h3>
+      <strong>Founder · Builder · Software Developer</strong>
+      <p>
+        Bringing a craftsman's perspective to technology,
+        business systems and independent engineering.
+      </p>
+      <a href="https://devon-tyler.com/">Founder website</a>
+      ·
+      <a href="https://github.com/devontyler">GitHub profile</a>
+    </td>
+  </tr>
+</table>
+
+Devon founded Evident Technologies LLC and Tillerstead LLC,
+a separate New Jersey trade business.
+
+The founder's independent projects and related businesses
+retain their respective ownership, responsibilities and
+release decisions.
+
+---
+
+## Corporate Values
+
+**Craftsmanship · Truth · Stewardship · Accountability · Independence**
+
+Our founder's Christian faith informs a commitment to
+honest work, responsible stewardship, human dignity and
+service to others.
+
+We aim to earn trust through the quality of our work,
+the clarity of our commitments and the responsibility
+with which we fulfill them.
+
+---
+
+## Explore Evident
+
+| Destination | Purpose |
+| --- | --- |
+| [Corporate website](https://evidtech.com/) | Company information |
+| [Professional services](../Services/README.md) | Commercial capabilities |
+| [Website engineering](../Services/WEBSITES.md) | Website services |
+| [Business systems](../Services/BUSINESS-SYSTEMS.md) | Software and workflows |
+| [Digital infrastructure](../Services/INFRASTRUCTURE.md) | Technical services |
+| [Portfolio](../Services/PORTFOLIO.md) | Demonstrations and selected work |
+| [Innovation](../Services/INNOVATION.md) | Research direction |
+| [Corporate repository](../README.md) | Public organization documentation |
+| [Brand resources](../brand/README.md) | Corporate visual identity |
+
+---
+
+## Public Engineering & Governance
+
+Selected documentation, source materials, development
+projects and workflow mechanisms are made available through
+this organization.
+
+Public visibility does not establish unrestricted reuse
+rights, access to connected systems or production availability.
+
+External code contributions remain closed unless separately
+authorized. Public, non-sensitive defect reports and proposals
+are welcome where repository forms are provided.
+
+[Contribution policy](../CONTRIBUTING.md)
+·
+[Code of conduct](../CODE_OF_CONDUCT.md)
+·
+[Verification](../VERIFY.md)
+·
+[Security](../SECURITY.md)
+
+---
+
+## Build Something That Lasts.
+
+<p align="center">
+  <strong>
+    A better website. A more capable business system.
+    A foundation for your next stage of growth.
+  </strong>
+</p>
+
+<p align="center">
+  Tell us what you are building.
+</p>
+
+<p align="center">
+  <a href="https://evidtech.com/contact/">
+    <img src="https://img.shields.io/badge/DISCUSS_YOUR_PROJECT-EVIDENT_TECHNOLOGIES-B39A68?style=for-the-badge" alt="Discuss a project" />
+  </a>
+</p>
+
+| Contact | Published channel |
+| --- | --- |
+| Business and general inquiries | [operations@evidtech.com](mailto:operations@evidtech.com) |
+| Corporate website | [evidtech.com](https://evidtech.com/) |
+| Security reporting | [security@evidtech.com](mailto:security@evidtech.com) |
+| Conduct and rights concerns | [legal@evidtech.com](mailto:legal@evidtech.com) |
+
+Do not submit confidential records, credentials, private
+client information or sensitive vulnerability details
+through public repository channels.
+
+Contracting and trade engagements require separate scoped
+agreements and confirmation of applicable qualifications,
+licenses, permits, insurance and capacity.
+
+Public materials do not establish legal representation,
+forensic certification, court acceptance, government
+authority or professional licensure.
+
+---
+
+<p align="center">
+  <a href="https://evidtech.com/">
+    <img src="assets/evident-corporate-seal.webp"
+         width="180"
+         alt="Evident Technologies LLC corporate seal" />
+  </a>
+</p>
+
+<h2 align="center">EVIDENT TECHNOLOGIES LLC</h2>
+
+<p align="center">
+  New Jersey · United States of America
+</p>
+
+<p align="center">
+  <strong>
+    Human dignity. Disciplined engineering. Verifiable work.
+  </strong>
+</p>
+
+<p align="center">
+  Understand it. Own it. Build upon it.
+</p>
+
+<p align="center">
+  Copyright © 2026 Evident Technologies LLC.<br />
+  All rights reserved, subject to applicable licenses.
+</p>
+
+<img src="assets/evident-stone-footer.svg"
+     width="1200"
+     alt="Continuous charcoal granite foundation with gold trim." />
