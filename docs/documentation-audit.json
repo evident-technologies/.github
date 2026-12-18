@@ -1,5 +1,5 @@
 {
-  "observed_date": "2026-11-13",
+  "observed_date": "2026-12-12",
   "baseline": "743fc9ca2136ed0187f2730d5a736ba7fd88bae9",
   "sources": {
     "S1": "Current owner instructions for this objective, including R1/R1.1/R1.2; no merge permission inferred",
@@ -17,17 +17,18 @@
     {
       "path": ".github/PULL_REQUEST_TEMPLATE.md",
       "purpose": "PR review",
-      "intake_classification": "STALE",
-      "identified_issue": "Application-only checklist implied universal build gates.",
-      "proposed_treatment": "Use applicable checks, exact scope, privacy, and approval gates.",
+      "intake_classification": "PROPOSED",
+      "identified_issue": "The prior checklist did not explicitly require the Vault/Museum Glass boundary, final artifact, media, authorization, and post-deployment evidence.",
+      "proposed_treatment": "Add an applicability-aware review checklist that distinguishes actual security controls from UI deterrence and requires evidence for artifact, media, runtime, and release gates.",
       "source_authority": [
-        "S2",
+        "S1",
+        "S3",
         "S4",
         "S5",
-        "S7"
+        "S10"
       ],
-      "acceptance_criteria": "Template is usable for documentation and reports actual checks.",
-      "final_disposition": "REVIEW_PROPOSAL; current facts qualified; founder/Manager approval as applicable"
+      "acceptance_criteria": "Checklist is usable for documentation, libraries, applications, Workers, and static sites; checks can be marked N/A with reasons; no false assertion that obfuscation or client UI prevents access; current results and limitations are recorded.",
+      "final_disposition": "REVIEW_PROPOSAL; reusable policy requires founder/Manager review and explicit adoption by each product owner; no production enforcement implied."
     },
     {
       "path": ".github/copilot-instructions.md",
@@ -418,6 +419,22 @@
       ],
       "acceptance_criteria": "Matches callable source; no private identifiers or unexecuted coverage claims; selected gates require real evidence.",
       "final_disposition": "SOURCE_IMPLEMENTED; consuming products require their own execution receipts; no production release."
+    },
+    {
+      "path": "docs/MUSEUM-GLASS-VAULT-BASELINE.md",
+      "purpose": "Common application security and publication boundary baseline",
+      "intake_classification": "NEW_PROPOSAL",
+      "identified_issue": "No single shared description separated deliberate browser disclosure from protected server execution, private originals, and verifiable release admission.",
+      "proposed_treatment": "Define a classification-driven Museum Glass/Vault contract, protected-media flow, edge controls, release gates, application profiles, and evidence limitations without granting deployment authority.",
+      "source_authority": [
+        "S1",
+        "S3",
+        "S4",
+        "S5",
+        "S10"
+      ],
+      "acceptance_criteria": "Distinguishes public, protected, confidential, and secret data; states client-side deterrents do not provide access control; preserves product-owned workflow authority; records proposal status and verification limitations.",
+      "final_disposition": "REVIEW_PROPOSAL; adoption and operational enforcement remain with each product owner and authorized release authority."
     }
   ]
 }
