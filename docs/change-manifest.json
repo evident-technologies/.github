@@ -8,6 +8,11 @@
       "sha256": "80f5d8a3fd949eee761d542aa895611830c5124dc7a3c9583a4a384f168ee179"
     },
     {
+      "path": ".github/copilot-instructions.md",
+      "change": "modified",
+      "sha256": "b50b4d3cd5aa51182e846de4bd5c4714cfe0928c49240cd4740e7be1490645dc"
+    },
+    {
       "path": ".github/ISSUE_TEMPLATE/bug_report.yml",
       "change": "modified",
       "sha256": "ee25c22046cb0cb14711ae619c4a5f80fccd67ee28858c49d3dd2b890f61269d"
@@ -28,9 +33,14 @@
       "sha256": "4af65ea7ca15fb3f5e543e72a4be42946e0b870870c8317294d6f09036449420"
     },
     {
-      "path": ".github/copilot-instructions.md",
-      "change": "modified",
-      "sha256": "b50b4d3cd5aa51182e846de4bd5c4714cfe0928c49240cd4740e7be1490645dc"
+      "path": ".github/workflows/cloudflare-pages.yml",
+      "change": "added",
+      "sha256": "47cbdecd1329812b1fbde02916c7f7d14d2c5ff2961036dbe225912a0b688e2d"
+    },
+    {
+      "path": ".github/workflows/cloudflare-workers.yml",
+      "change": "added",
+      "sha256": "5246e2748c3620b76c5f2fb504d22abd687eee043e409f5434dcb89e34881780"
     },
     {
       "path": ".github/workflows/optical-receipt-replay.yml",
@@ -63,54 +73,14 @@
       "sha256": "643b412a4334cf9832b5139106f12ea701470790c382c9c54cabb7b3565bacfe"
     },
     {
-      "path": "CODE_OF_CONDUCT.md",
-      "change": "modified",
-      "sha256": "dd0252152e5c9f8371a2d196ae8bbc9fee6220ae61f118525d5960e42d5c1002"
-    },
-    {
-      "path": "CONTRIBUTING.md",
-      "change": "modified",
-      "sha256": "083774d4e67b4423bc3ac06d9d63bd836d3dd14e8cf77fa64d5915dce6b5779b"
-    },
-    {
-      "path": "README.md",
+      "path": ".pre-commit-config.yaml",
       "change": "added",
-      "sha256": "7b7e0906d476dde98833902f2e7fb96cd92813cd2fd707cf2c396884209a969f"
-    },
-    {
-      "path": "SECURITY.md",
-      "change": "modified",
-      "sha256": "eb3acd30ce950de8206c4e2fa7861accc16408e4d15f147392d7676da8a20c33"
-    },
-    {
-      "path": "SUPPORT.md",
-      "change": "modified",
-      "sha256": "991474a7e0cd2e3f5067ebff2691b1c30065f0b08c5d6fb8d5db6622599285d5"
-    },
-    {
-      "path": "VERIFY.md",
-      "change": "modified",
-      "sha256": "3d96f2bb7225002988e59fc9d6f46c4d3cbe05d9f33dada55e2f927f00f14f75"
-    },
-    {
-      "path": "WORKSPACE.md",
-      "change": "modified",
-      "sha256": "e1cb7f80d422882194f873cf1d9387864b9f7341ca55f87155c8ce85532c6924"
-    },
-    {
-      "path": "brand/README.md",
-      "change": "modified",
-      "sha256": "a59b66181b8569f438d3c17cc96d16b3da1e8e4b9c6ecca943fc2741d0245b94"
+      "sha256": "491fc6b54badb1393d8ec8e49e93116f6353a771a31ed5746a9e71bc73c5a3d2"
     },
     {
       "path": "brand/brand.css",
       "change": "modified",
       "sha256": "7bebc050b168f602f78c4bef95c0a8e83036e5127065145f0d32268d36709c9b"
-    },
-    {
-      "path": "brand/candidates/README.md",
-      "change": "added",
-      "sha256": "6e635595edc680d999424ff7fb866fee1739e039c2922337de5bdc18879d42d8"
     },
     {
       "path": "brand/candidates/candidate-a-lockup-dark.svg",
@@ -173,6 +143,11 @@
       "sha256": "04138a169b8e0aa48f5f057e24b6936a22d510951fd3d4a6677f6dd981585f26"
     },
     {
+      "path": "brand/candidates/README.md",
+      "change": "added",
+      "sha256": "6e635595edc680d999424ff7fb866fee1739e039c2922337de5bdc18879d42d8"
+    },
+    {
       "path": "brand/candidates/tokens.json",
       "change": "added",
       "sha256": "52a8f1266cdb0b8ac7080876744da52003f887f686bf80c87b0181adf9f333c8"
@@ -181,6 +156,11 @@
       "path": "brand/manifest.json",
       "change": "modified",
       "sha256": "a090130cc6df74354e194698a616cbd9d06f3700009c807f53e0bb8a459bd7c6"
+    },
+    {
+      "path": "brand/README.md",
+      "change": "modified",
+      "sha256": "a59b66181b8569f438d3c17cc96d16b3da1e8e4b9c6ecca943fc2741d0245b94"
     },
     {
       "path": "brand/source-inventory.json",
@@ -193,14 +173,69 @@
       "sha256": "b9dad417a09d845c18a072ea9aba89ff79c3595f545aeb70520c5a9f4d2ad536"
     },
     {
+      "path": "cloudflare/README.md",
+      "change": "added",
+      "sha256": "7b0d8df09a3c13d0c799015bc177cdd102d56f1f2e4d707ca3e37221083524b4"
+    },
+    {
+      "path": "cloudflare/waf-custom/main.tf",
+      "change": "added",
+      "sha256": "d7f00de319d3b48fbe12b993524387e02f2e2aec47c6b34a4169b639efeb9b2c"
+    },
+    {
+      "path": "cloudflare/waf-custom/variables.tf",
+      "change": "added",
+      "sha256": "1676a6fc0e4a57c8736bb5a19afa8295bc07de188f53f4aeaf73978bfe5872d0"
+    },
+    {
+      "path": "cloudflare/waf-custom/versions.tf",
+      "change": "added",
+      "sha256": "db6b120fb65c6653267c5fd5a54a2e287a15649134eee819a4e6b92f1b10c3ef"
+    },
+    {
+      "path": "cloudflare/zone-baseline/main.tf",
+      "change": "added",
+      "sha256": "c41e4bd94c1985c2f7c393585c21494d200164d4ddcbb3e0e0dceca19bdec0a0"
+    },
+    {
+      "path": "cloudflare/zone-baseline/variables.tf",
+      "change": "added",
+      "sha256": "63ae90ce84395dbd936132ac7bdbdd2bfa213a15433f146db33c67893579ab3d"
+    },
+    {
+      "path": "cloudflare/zone-baseline/versions.tf",
+      "change": "added",
+      "sha256": "db6b120fb65c6653267c5fd5a54a2e287a15649134eee819a4e6b92f1b10c3ef"
+    },
+    {
+      "path": "CODE_OF_CONDUCT.md",
+      "change": "modified",
+      "sha256": "dd0252152e5c9f8371a2d196ae8bbc9fee6220ae61f118525d5960e42d5c1002"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "change": "modified",
+      "sha256": "083774d4e67b4423bc3ac06d9d63bd836d3dd14e8cf77fa64d5915dce6b5779b"
+    },
+    {
       "path": "docs/ACTION-PINS.md",
       "change": "added",
       "sha256": "b4f44539964d206c093585a5670cf2b080a9b9338fe2b815a7dbef1ef06c514e"
     },
     {
+      "path": "docs/change-manifest.json",
+      "change": "modified",
+      "sha256": null
+    },
+    {
       "path": "docs/COMPANY.md",
       "change": "added",
       "sha256": "01ce87025f2f9276513a76949dbf0d1a7aa3bad005cec72e739d3cace5330176"
+    },
+    {
+      "path": "docs/documentation-audit.json",
+      "change": "modified",
+      "sha256": "07eb6c857ad559591c1315dcccc7cd4bf9c413044aa2b325ff567b149e7d70dd"
     },
     {
       "path": "docs/DOCUMENTATION-AUDIT.md",
@@ -253,24 +288,19 @@
       "sha256": "501d724a2429c5406485cfbd1c9e7bd76f11d0557fada95e565e070c7128f599"
     },
     {
+      "path": "docs/RUNNER-OWNER-ISOLATION.md",
+      "change": "added",
+      "sha256": "fca3cfe02561f06fc97dba38b159de5be49498d8890be8b89da1d9bb066307da"
+    },
+    {
+      "path": "docs/SECURITY-CONTROL-PLANE.md",
+      "change": "added",
+      "sha256": "4268909ec12f285a93cc10e3c3ab9f58d4b750bbd1f0e56c4e8b3e9f5ebba2ba"
+    },
+    {
       "path": "docs/SERVICES.md",
       "change": "added",
       "sha256": "27d9fe8087e3539096e111d75a36c2f342ac50f4709dca410c3a8acfc3ecdd7d"
-    },
-    {
-      "path": "docs/VISUAL-REVIEW.md",
-      "change": "added",
-      "sha256": "8a89783498817b25723de88b0b42333715a684ad17243d0d193f82c1c63bc6bc"
-    },
-    {
-      "path": "docs/change-manifest.json",
-      "change": "added",
-      "sha256": null
-    },
-    {
-      "path": "docs/documentation-audit.json",
-      "change": "added",
-      "sha256": "0909076dcdd74bf124c8d4f179a18a885b59a1eada0e64b8e7e069d65b2fdcae"
     },
     {
       "path": "docs/source-inventory.json",
@@ -278,14 +308,24 @@
       "sha256": "4c4b73241213a374eebbe4659ff55ad5850eab7ea07a656063e031988b14d4cd"
     },
     {
+      "path": "docs/VISUAL-REVIEW.md",
+      "change": "added",
+      "sha256": "8a89783498817b25723de88b0b42333715a684ad17243d0d193f82c1c63bc6bc"
+    },
+    {
       "path": "governance/engineering-profiles.json",
       "change": "added",
       "sha256": "f5b56bb4318ab5dd7bc74abf4b220178157a68a0b3adf3179f683eeb4685ff6b"
     },
     {
-      "path": "profile/README.md",
-      "change": "modified",
-      "sha256": "435054f6c713768e01ac38225c04ae4f0fa487f584952d1fc265c183b4a3465c"
+      "path": "governance/security-control-plane.json",
+      "change": "added",
+      "sha256": "6a44fc465709e054f87e99f972b450c7f00e2d16b7ec2f5b082d13a14320682e"
+    },
+    {
+      "path": "inventory/visibility-snapshot-2026-12-12.json",
+      "change": "added",
+      "sha256": "565e9199f035b5eb5d234c2d97d317c38fb4c91039e3f6fec5d2d91cc0bd2fd8"
     },
     {
       "path": "profile/assets/evident-corporate-seal.webp",
@@ -318,14 +358,64 @@
       "sha256": "197950305bb99dab466cd63e5443f7a1e5aa2bc92df1448a5793cc3853dd7649"
     },
     {
+      "path": "profile/README.md",
+      "change": "modified",
+      "sha256": "435054f6c713768e01ac38225c04ae4f0fa487f584952d1fc265c183b4a3465c"
+    },
+    {
+      "path": "README.md",
+      "change": "added",
+      "sha256": "7b7e0906d476dde98833902f2e7fb96cd92813cd2fd707cf2c396884209a969f"
+    },
+    {
+      "path": "scripts/install_global_hooks.py",
+      "change": "added",
+      "sha256": "1363f043b351a861cbf9afcdd98d6c72465d778c9d47eaa4c40efb8593d4b601"
+    },
+    {
+      "path": "scripts/read_repo_guard.py",
+      "change": "added",
+      "sha256": "9e2923d335cf66529b9a6ddc2c5203d2f403b8d3a6517bcad362ed6cc38ea1f8"
+    },
+    {
       "path": "scripts/README.md",
       "change": "modified",
       "sha256": "c51ffeb8e809c605f2d793b45558fbedc63a3f139b742721a6ef66ca70fcf291"
     },
     {
-      "path": "scripts/test-approved-integration.py",
+      "path": "scripts/reconcile_visibility.py",
       "change": "added",
-      "sha256": "8b20f913ae2c600537c15d550b68d1121775afe4e192c3a1aee6b57b54bb6e7c"
+      "sha256": "f7eaacc1636aa1bfae31e4a29fdcaa166a51042e2ea3cd3bdf8a124893f0db44"
+    },
+    {
+      "path": "scripts/reconcile-branch-protection.py",
+      "change": "added",
+      "sha256": "c22e4daceb6635c38880fe5e1a04ef19e2847273927a59b610ceac34740d62d9"
+    },
+    {
+      "path": "scripts/register-ephemeral-runner.sh",
+      "change": "added",
+      "sha256": "d708cdc4cf18b6b9ec8ce5cc829549d916ec3c3ddc422036274967218d70ca92"
+    },
+    {
+      "path": "scripts/security-check.sh",
+      "change": "added",
+      "sha256": "1f03ea07024b272f24f7b32bbae5e74fc3b3b945bad0355b25e5c9e8e44720e9"
+    },
+    {
+      "path": "scripts/security-control-plane.py",
+      "change": "added",
+      "sha256": "f846e94b644ffa6f3496bc8ac011e64c678dc3a146d9b314b5dd994b9142d303"
+    },
+    {
+      "path": "scripts/setup-commit-signing.sh",
+      "change": "added",
+      "sha256": "553f7c9e75398ea059d83c0461841624567c3911c40962dd35592fe652511c34"
+    },
+    {
+      "path": "scripts/test-approved-integration.py",
+      "change": "modified",
+      "sha256": "b20307aa9c07dceb3e4f00bbd0dc6f3a91dd788c6d9c14b3936f014b03dbf22a"
     },
     {
       "path": "scripts/test-codeowners.py",
@@ -348,9 +438,74 @@
       "sha256": "a14ca9442983b9bfc332b2e2738d62363e320391a38ba5382da661ddce161794"
     },
     {
+      "path": "scripts/trufflehog-excludes.txt",
+      "change": "added",
+      "sha256": "6f5515b3d2374955c631dec012667cd24fc5ec9411bbfc21880bb8a025fa2daa"
+    },
+    {
+      "path": "scripts/validate-security-control-plane.py",
+      "change": "added",
+      "sha256": "cf0d3522e7f064dea6217c944b0edd18f0c2f668cd4f51bd6c56151c86df3ae5"
+    },
+    {
       "path": "scripts/verify-public-source.py",
       "change": "added",
       "sha256": "6bf65e3212834ee38e155663fcbc73613c06baf26512d3d869263a75ac81739c"
+    },
+    {
+      "path": "scripts/wrangler_config_lint.py",
+      "change": "added",
+      "sha256": "1675c5840578291c7dabf5969f4e644547227271e50865094e66de26d4607469"
+    },
+    {
+      "path": "SECURITY.md",
+      "change": "modified",
+      "sha256": "eb3acd30ce950de8206c4e2fa7861accc16408e4d15f147392d7676da8a20c33"
+    },
+    {
+      "path": "SUPPORT.md",
+      "change": "modified",
+      "sha256": "991474a7e0cd2e3f5067ebff2691b1c30065f0b08c5d6fb8d5db6622599285d5"
+    },
+    {
+      "path": "terraform/github-public-repository-ruleset/main.tf",
+      "change": "added",
+      "sha256": "b736c5ca3b0247985b3b739d029ceeb1e126b6bb3e660fa8512e904787fc49de"
+    },
+    {
+      "path": "terraform/github-public-repository-ruleset/README.md",
+      "change": "added",
+      "sha256": "9af12a91851bb88044e511cd8a7719b8d588dbbe51e38c2f1f0d755b23cab051"
+    },
+    {
+      "path": "terraform/github-public-repository-ruleset/variables.tf",
+      "change": "added",
+      "sha256": "334581c4d8882e50445f7e53ee2c522a37e3e88353895abaed552d897bd60864"
+    },
+    {
+      "path": "terraform/github-public-repository-ruleset/versions.tf",
+      "change": "added",
+      "sha256": "63cb1c7c03b7c5e64f1a9f58401546803feb452ab7ef15fd02af22854e807aa3"
+    },
+    {
+      "path": "tests/test_reconcile_visibility.py",
+      "change": "added",
+      "sha256": "5e76afba4bea52f39e20dab90acceedd5553d85ea99d72581144c2dcb9e8c5b1"
+    },
+    {
+      "path": "tests/test_security_control_plane.py",
+      "change": "added",
+      "sha256": "b904cb5a2df432d83d6b7d7868aad68f1f5b58ac5061ccc39bdd97a0c481ec6f"
+    },
+    {
+      "path": "VERIFY.md",
+      "change": "modified",
+      "sha256": "3d96f2bb7225002988e59fc9d6f46c4d3cbe05d9f33dada55e2f927f00f14f75"
+    },
+    {
+      "path": "WORKSPACE.md",
+      "change": "modified",
+      "sha256": "e1cb7f80d422882194f873cf1d9387864b9f7341ca55f87155c8ce85532c6924"
     }
   ],
   "reconciliation_main": "0884d789f801c79fba9ad1374a3ed6cc7ac4511e",
