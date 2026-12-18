@@ -1,0 +1,21 @@
+repos:
+  - repo: https://github.com/gitleaks/gitleaks
+    rev: v8.24.2
+    hooks:
+      - id: gitleaks
+
+  - repo: local
+    hooks:
+      - id: trufflehog-filesystem
+        name: TruffleHog filesystem secret scan
+        entry: trufflehog filesystem --exclude-paths scripts/trufflehog-excludes.txt --no-update --fail --fail-on-scan-errors .
+        language: system
+        pass_filenames: false
+        stages: [pre-commit]
+
+      - id: wrangler-config-lint
+        name: Validate Wrangler configuration and local-secret hygiene
+        entry: python3 scripts/wrangler_config_lint.py
+        language: system
+        pass_filenames: false
+        stages: [pre-commit]
