@@ -3,7 +3,7 @@
 
 <p align="center">
   <a href="https://evidtech.com/">
-    <img src="assets/evident-titanium-heading.webp"
+    <img src="profile/assets/evident-titanium-heading.webp"
          width="1200"
          alt="Evident Technologies LLC — Clear systems. Accountable technology." />
   </a>
