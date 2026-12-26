@@ -18,13 +18,15 @@ From the first line of code to the final finishing detail, I enjoy making things
 
 | Workshop | What we can develop |
 | --- | --- |
-| [Digital experiences](https://github.com/evident-technologies/.github/blob/main/Services/WEBSITES.md) | Mobile-first websites, commerce, interfaces and digital identities |
+| [Digital experiences](https://github.com/evident-technologies/.github/blob/main/Services/WEBSITES.md) | Mobile-first websites, commerce, interfaces and digital identities, with flexible page sections, responsive layouts and distinctive visual and interactive details |
 | [Software & systems](https://github.com/evident-technologies/.github/blob/main/Services/BUSINESS-SYSTEMS.md) | Applications, integrations, automation and business tools |
 | [Infrastructure](https://github.com/evident-technologies/.github/blob/main/Services/INFRASTRUCTURE.md) | Deployment, portable data, maintainable computing and recovery |
 | [Invention & research](https://github.com/evident-technologies/.github/blob/main/Services/INNOVATION.md) | AI, language engineering, creative technology and prototypes |
 | [Craft & enterprise](https://github.com/evident-technologies/.github/blob/main/Services/README.md) | Multidisciplinary design, fabrication and lawful trade opportunities |
 
 Need something that does not fit a category? Bring the challenge. We evaluate feasibility, scope, cost, qualifications and legal requirements before accepting an engagement.
+
+Website examples may be conceptual or synthetic and are labeled accordingly. Client names, branding, screenshots and project details appear only with permission. Features and delivery scope are confirmed for each engagement.
 
 ## The developer's loop
 
