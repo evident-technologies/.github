@@ -1,0 +1,90 @@
+# Copyright 2027 Evident Technologies LLC. All rights reserved.
+# Generic reusable file-presence check. Callers select their own evidence.
+name: Verify Governance
+
+on:
+  workflow_call:
+    inputs:
+      required-files:
+        description: One required repository-relative file per line
+        required: true
+        type: string
+      advisory-files:
+        description: Optional evidence to report separately when unavailable
+        required: false
+        type: string
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Governance Validation
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Check out event revision
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          allow-unsafe-pr-checkout: false
+
+      - name: Verify declared files in the event tree
+        shell: python3 -I {0}
+        env:
+          REQUIRED_FILES: ${{ inputs.required-files }}
+          ADVISORY_FILES: ${{ inputs.advisory-files }}
+        run: |
+          import os
+          import re
+          import subprocess
+          import sys
+
+          def git(*args):
+              return subprocess.check_output(
+                  ["git", "--no-replace-objects", "--literal-pathspecs", *args],
+                  stderr=subprocess.DEVNULL,
+              )
+
+          def paths(key):
+              raw = os.environ[key]
+              items = raw.splitlines()
+              if len(items) > 32 or len(raw) > 4096:
+                  sys.exit("Invalid file list size")
+              for item in items:
+                  if not re.fullmatch(r"[A-Za-z0-9_./-]{1,200}", item):
+                      sys.exit("Invalid file name")
+                  if any(part in ("", ".", "..", ".git") for part in item.lower().split("/")):
+                      sys.exit("Invalid file path")
+              return items
+
+          required = paths("REQUIRED_FILES")
+          advisory = paths("ADVISORY_FILES")
+          files = required + advisory
+          if not required or len(set(files)) != len(files):
+              sys.exit("Provide unique paths and at least one required file")
+          head = git("rev-parse", "--verify", "HEAD").decode("ascii").strip()
+          if head != os.environ["GITHUB_SHA"]:
+              sys.exit("Checkout differs from the event revision")
+
+          def present(path):
+              record = git("ls-tree", "-z", "--full-tree", head, "--", path)
+              if not record:
+                  return False
+              metadata, filename = record.split(b"\t", 1)
+              mode, kind, oid = metadata.split()
+              return (
+                  filename == path.encode("ascii") + b"\0"
+                  and mode in (b"100644", b"100755")
+                  and kind == b"blob"
+                  and int(git("cat-file", "-s", oid.decode("ascii"))) > 0
+              )
+
+          missing = sum(not present(path) for path in required)
+          unknown = sum(not present(path) for path in advisory)
+          print(f"Required files present: {len(required) - missing}/{len(required)}")
+          if unknown:
+              print(f"::warning::UNVERIFIED advisory files: {unknown}/{len(advisory)}")
+          if missing:
+              sys.exit("Missing, empty or non-regular required files")
